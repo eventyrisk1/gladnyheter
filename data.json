@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-05T00:53",
+ "updated": "2026-12-05T08:38",
  "categories": [
   {
    "id": "samfunn",
    "name": "Samfunn",
    "stories": [
     {
-     "title": "Ildsjel fra Nordland hedret i regjeringskvartalet",
+     "title": "Årets ildsjel fra Nordland hedret i regjeringskvartalet",
      "url": "https://www.nrk.no/artikkel/eldsjel-fra-nordland-vart-heidra-i-regjeringskvartalet-1534987",
      "source": "NRK Nordland",
-     "summary": "Statsminister Jonas Gahr Støre og kultur- og likestillingsminister Lubna Jaffery hedret vinneren av prisen «Årets eldsjel» under en markering i regjeringskvartalet.",
+     "summary": "Statsminister Jonas Gahr Støre og kulturminister Lubna Jaffery hedret vinneren av prisen for årets ildsjel under en markering i regjeringskvartalet.",
      "img": "https://gfx.nrk.no/qx7Lccg4yb85Id6gFndIbgqx5vkWtst-aNU_7cLdfVyw.jpg",
-     "published": "2026-12-04T18:40Z"
+     "published": "2026-12-04T18:42Z"
     },
     {
-     "title": "Loddtrekning utforskes som demokratisk verktøy i Europa",
-     "url": "https://www.nytid.no/kjaere-folk-kjaere-borgere/",
-     "source": "Ny Tid",
-     "summary": "En ny dokumentar følger europeiske borgerforsamlinger over fem år og ser på hvordan representasjon via loddtrekning kan bidra til å fornye demokratiet.",
-     "published": "2026-12-04T23:01Z",
-     "img": "https://www.nytid.no/media/2026/11/modern-times-review-dear-people-dear-citizens-1.png"
-    },
-    {
-     "title": "Kunnskapsministeren vurderer plan for ingeniørutdanningen på nytt",
-     "url": "https://www.tu.no/karriere/ap-gjor-helomvending-i-plan-for-ingeniorutdanningen-viktig-a-lytte/7191149",
+     "title": "Stortinget enige om bredt forlik for datasentre",
+     "url": "https://www.tu.no/industri/datasenter-forlik-pa-stortinget/7191426",
      "source": "Teknisk Ukeblad",
-     "summary": "Forsknings- og høyere utdanningsminister Eileen Fugelsnes gjør en helomvending og vil se på saken om ny rammeplan for ingeniørutdanningen på nytt.",
-     "img": "https://image.tu.no/7191315.webp?imageId=7191315&x=0.00&y=10.28&cropw=100.00&croph=71.67&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=636&format=jpg",
-     "published": "2026-12-04T09:25Z"
+     "summary": "Høyre, Arbeiderpartiet, Fremskrittspartiet, Senterpartiet og Kristelig Folkeparti har inngått et bredt politisk forlik om regulering av datasentre i Norge.",
+     "img": "https://image.tu.no/7191434.webp?imageId=7191434&width=1058&height=636&format=jpg",
+     "published": "2026-12-03T14:13Z"
+    },
+    {
+     "title": "Flere undervisningsinspektører enn rektorer i norske skoler",
+     "url": "https://www.utdanningsnytt.no/skoleledelse-skoleleder/mellomlederboomen/510311",
+     "source": "Utdanningsnytt",
+     "summary": "For første gang er det registrert flere årsverk med undervisningsinspektører enn rektorer i landets skoler.",
+     "img": "https://image.utdanningsnytt.no/510641.jpg?imageId=510641&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1587&height=954&format=jpg",
+     "published": "2026-12-05T05:31Z"
     }
    ]
   },
@@ -36,28 +36,28 @@
    "name": "Økonomi og næringsliv",
    "stories": [
     {
-     "title": "Sparebankenes samfunnsbidrag løftes frem",
-     "url": "https://e24.no/naeringsliv/i/xJ3bP8/er-det-ditt-idrettslag-som-skal-betale-for-kundeutbytte",
-     "source": "E24",
-     "summary": "Gjennom 200 år har norske sparebanker gitt overskudd tilbake til idrettslag, lokalsamfunn og frivillighet i form av gaver og kundeutbytte.",
-     "img": "https://akamai.vgc.no/v2/images/55e413ef-883f-3b0e-bc08-5484937a251d?format=auto&w=1000&s=117dbf56d16c191a8df2dadefb18d4ee3c8f50cb",
-     "published": "2026-12-04T16:15Z"
-    },
-    {
-     "title": "Bred enighet om nytt datasenter-forlik på Stortinget",
-     "url": "https://www.tu.no/industri/datasenter-forlik-pa-stortinget/7191426",
+     "title": "Mærsks nye kjempeskip tilrettelegger for grønnere drivstoff",
+     "url": "https://www.tu.no/maritim/maersk-nye-containerskip-far-plass-til-24000-containere/7188994",
      "source": "Teknisk Ukeblad",
-     "summary": "Høyre, Arbeiderpartiet, Fremskrittspartiet, Senterpartiet og Kristelig Folkeparti er blitt enige om et felles forlik for datasentre.",
-     "img": "https://image.tu.no/7191434.webp?imageId=7191434&width=1058&height=636&format=jpg",
-     "published": "2026-12-03T14:11Z"
+     "summary": "De største containerskipene i Mærsks flåte får plass til 24 000 containere og kan veksle sømløst mellom flytende gass og vanlig bunkersolje.",
+     "img": "https://image.tu.no/7189198.webp?imageId=7189198&x=0.00&y=18.47&cropw=100.00&croph=73.30&heightx=9.66&heighty=0.00&heightw=40.48&heighth=100.00&width=1058&height=636&format=jpg",
+     "published": "2026-12-04T11:18Z"
     },
     {
-     "title": "Endringer i nordmenns kjøpevaner for mat",
+     "title": "Ferske tall: Endrede handlevaner for kjøtt og fisk blant nordmenn",
      "url": "https://www.forskning.no/mat-ntb/folk-kjoper-mindre-fisk-og-mer-kjott/2747140",
      "source": "forskning.no",
-     "summary": "Forbruket av fisk har gått ned med 19 prosent det siste tiåret, mens nordmenn kjøpte mer rødt kjøtt fra 2024 til 2025.",
+     "summary": "Nordmenns forbruk av fisk har sunket med 19 prosent det siste tiåret, mens kjøpet av rødt kjøtt har økt det siste året.",
      "img": "https://image.forskning.no/2747285.jpg?imageId=2747285&panox=0.00&panoy=0.00&panow=100.00&panoh=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=webp&format=jpg",
-     "published": "2026-12-02T08:23Z"
+     "published": "2026-12-02T08:25Z"
+    },
+    {
+     "title": "Det forsvant 6.000 jobber i USA i november",
+     "url": "https://e24.no/internasjonal-oekonomi/i/3B9Xmq/det-forsvant-6-000-jobber-i-usa-i-november-langt-svakere-enn-ventet",
+     "source": "E24",
+     "summary": "– Jobbtallene er langt svakere enn ventet, sier sjeføkonom. Nå venter han enkelthopp for renten…",
+     "img": "https://akamai.vgc.no/v2/images/0c5712bc-1b40-30fd-8646-bbfb8a11006f?format=auto&w=1000&s=dccae45eedab33ef09253c1d05fcd47525891383",
+     "published": "2026-12-04T13:35Z"
     }
    ]
   },
@@ -66,28 +66,28 @@
    "name": "Vitenskap og teknologi",
    "stories": [
     {
-     "title": "Forskere avdekker eggets uventede styrke",
-     "url": "https://www.forskning.no/dyreverden-fysikk/forskere-avdekker-unike-eggenskaper-de-er-fantastiske/2747455",
-     "source": "forskning.no",
-     "summary": "Ny forskning viser at eggeskallet har unike egenskaper som gjør det i stand til å tåle store påkjenninger på helt spesielle måter.",
-     "img": "https://image.forskning.no/2748176.webp?imageId=2748176&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-03T23:02Z"
-    },
-    {
-     "title": "Norsk teknologi kutter klimagassutslipp ved CERN",
+     "title": "Norsk kjøleteknologi kutter klimagassutslipp ved CERN",
      "url": "https://gemini.no/2026/12/bidrar-til-mindre-utslipp-fra-cern/",
      "source": "Gemini",
-     "summary": "Et nytt kjølesystem ved forskningssenteret CERN er utviklet med norske bidrag og gir betydelig lavere utslipp av klimagasser.",
+     "summary": "Forskere med norske bidrag har utviklet et nytt kjølesystem ved forskningssenteret CERN som gir vesentlig lavere utslipp av klimagasser.",
      "img": "https://gemini.no/wp-content/uploads/2026/12/kjoleanlegg-cern-foto-armin-hafner-ntnu-265x152.jpg",
-     "published": "2026-12-04T03:01Z"
+     "published": "2026-12-04T03:03Z"
     },
     {
-     "title": "Nye gigantskip kan veksle sømløst mellom drivstofftyper",
-     "url": "https://www.tu.no/maritim/maersk-nye-containerskip-far-plass-til-24000-containere/7188994",
-     "source": "Teknisk Ukeblad",
-     "summary": "Mærsks nyeste containerskip får plass til 24.000 containere og kan skifte direkte mellom konvensjonelt bunkersdrivstoff og flytende naturgass.",
-     "img": "https://image.tu.no/7189198.webp?imageId=7189198&x=0.00&y=18.47&cropw=100.00&croph=73.30&heightx=9.66&heighty=0.00&heightw=40.48&heighth=100.00&width=1058&height=636&format=jpg",
-     "published": "2026-12-04T11:15Z"
+     "title": "Forskere har avdekket nye mekaniske egenskaper ved eggeskall",
+     "url": "https://www.forskning.no/dyreverden-fysikk/forskere-avdekker-unike-eggenskaper-de-er-fantastiske/2747455",
+     "source": "forskning.no",
+     "summary": "Ny forskning viser at eggeskall tåler betydelig mer enn antatt takket være en unik og overraskende sammensatt struktur.",
+     "img": "https://image.forskning.no/2748176.webp?imageId=2748176&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
+     "published": "2026-12-03T23:05Z"
+    },
+    {
+     "title": "Forskning undersøker hvilke resirkuleringsgrep som sparer naturen best",
+     "url": "https://gemini.no/2026/12/mest-klimavennlig-er-ikke-alltid-mest-miljovennlig/",
+     "source": "Gemini",
+     "summary": "En studie av sju ulike måter å resirkulere et bygg på viser at de mest klimavennlige løsningene ikke nødvendigvis er de beste for miljøet som helhet.",
+     "img": "https://gemini.no/wp-content/uploads/2026/11/khin-su-su-kyaw-foto-ntnu-265x152.jpeg",
+     "published": "2026-12-04T13:44Z"
     }
    ]
   },
@@ -96,28 +96,28 @@
    "name": "Kunstig intelligens",
    "stories": [
     {
-     "title": "Forskningsprosjekt inviterer folk til å forbedre sosiale roboter",
-     "url": "https://gemini.no/2026/12/bli-med-og-gjor-sosiale-roboter-bedre/",
-     "source": "Gemini",
-     "summary": "Forskere søker deltakere som vil hjelpe sosiale roboter med å bli flinkere til å føre samtaler og yte praktisk bistand.",
-     "img": "https://gemini.no/wp-content/uploads/2026/12/roboter-cut-pande-erlimo-mishra-foto-bjorn-kvaal-265x152.jpg",
-     "published": "2026-12-04T03:00Z"
-    },
-    {
-     "title": "Spillmotoren GameMaker innfører kvalitetskrav for KI-bidrag",
+     "title": "GameMaker innfører kvalitetsregler for AI-bidrag",
      "url": "https://www.gamereactor.no/gamemaker-innforer-regler-for-ai-bidrag-for-a-stoppe-kodeinnleveringer-med/",
      "source": "Gamereactor",
-     "summary": "GameMaker krever heretter menneskelig tilsyn og setter grenser for KI-generert kode for å forhindre innleveringer av lav kvalitet.",
-     "published": "2026-12-03T18:03Z",
+     "summary": "Spillmotoren GameMaker har innført krav om menneskelig tilsyn og klare grenser for maskinskapt kode for å forhindre bidrag med lav innsats.",
+     "published": "2026-12-03T18:06Z",
      "img": "https://www.gamereactor.no/wp-content/uploads/sites/6/2026/12/ss_da8367fe734a77cc4d400199a9661eeea84170b1.1920x1080-1600x900.jpg"
     },
     {
-     "title": "NSM anbefaler overgang til kvantesikker kryptering",
-     "url": "https://www.tu.no/sikkerhet/nsm-advarer-om-ki-utvikling-arbeidet-ma-starte-umiddelbart/7191527",
-     "source": "Teknisk Ukeblad",
-     "summary": "Nasjonal sikkerhetsmyndighet peker på den raske teknologi- og KI-utviklingen og råder virksomheter til å forberede seg på kvantesikre løsninger.",
-     "img": "https://image.tu.no/7191539.webp?imageId=7191539&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=14.97&heighty=0.00&heightw=41.43&heighth=100.00&width=1058&height=636&format=jpg",
-     "published": "2026-12-04T07:17Z"
+     "title": "Forskere inviterer folk til å trene opp sosiale roboter",
+     "url": "https://gemini.no/2026/12/bli-med-og-gjor-sosiale-roboter-bedre/",
+     "source": "Gemini",
+     "summary": "Et forskningsprosjekt søker frivillige deltakere for å gjøre sosiale roboter flinkere til å føre naturlige samtaler og gi praktisk hjelp.",
+     "img": "https://gemini.no/wp-content/uploads/2026/12/roboter-cut-pande-erlimo-mishra-foto-bjorn-kvaal-265x152.jpg",
+     "published": "2026-12-04T03:03Z"
+    },
+    {
+     "title": "Jeg er lei ukritisk bruk av KI",
+     "url": "https://www.ballade.no/politikk-debatt/jeg-er-lei-ukritisk-bruk-av-ki/",
+     "source": "Ballade",
+     "summary": "Kan dere se opp fra skjermen og høre på oss, eller må vi skrive det på en KI-plakat for at dere skal få det med dere?",
+     "img": "https://www.ballade.no/wp-content/uploads/2026/12/Ingrid-Heline-Skore-Solberg-scaled.jpg",
+     "published": "2026-12-04T12:22Z"
     }
    ]
   },
@@ -126,28 +126,28 @@
    "name": "Natur og miljø",
    "stories": [
     {
-     "title": "Regjeringen vil satse 25 millioner kroner på villaksen",
+     "title": "Fire nye skogområder vernes i Nordland",
+     "url": "https://www.nrk.no/artikkel/verner-fire-skogomrader-i-nordland-1534933",
+     "source": "NRK Trøndelag",
+     "summary": "Myndighetene har vedtatt vern av fire verdifulle skogområder i Nordland for å sikre sårbart natur- og artsmangfold.",
+     "img": "https://gfx.nrk.no/0wSsnXl4b6bEPn2yDkKF5gXQrFuhSuKX7oBJpN6Avmtw.jpg",
+     "published": "2026-12-04T11:35Z"
+    },
+    {
+     "title": "Regjeringen vil bevilge 25 millioner kroner til villaksen",
      "url": "https://www.nrk.no/artikkel/regjeringa-onsker-a-bruke-25-millioner-pa-villaksen-1534920",
      "source": "NRK Trøndelag",
-     "summary": "Det foreslås å bevilge 25 millioner kroner til tiltak som skal styrke og bevare villaksbestandene i norske elver.",
+     "summary": "Det er lagt frem forslag om å sette av 25 millioner kroner til målrettede tiltak for å bevare den norske villaksbestanden.",
      "img": "https://gfx.nrk.no/BAHFfHVNufCh0n3f6Bzv3w1eiBylyGazTG5hjxB7j_FA.jpg",
-     "published": "2026-12-04T11:09Z"
+     "published": "2026-12-04T11:12Z"
     },
     {
-     "title": "Forskere har undersøkt den beste måten å resirkulere hus på",
-     "url": "https://gemini.no/2026/12/mest-klimavennlig-er-ikke-alltid-mest-miljovennlig/",
-     "source": "Gemini",
-     "summary": "En ny studie har sammenlignet sju ulike metoder for å resirkulere bygninger for å avdekke hvilke løsninger som gagner naturen mest.",
-     "img": "https://gemini.no/wp-content/uploads/2026/11/khin-su-su-kyaw-foto-ntnu-265x152.jpeg",
-     "published": "2026-12-04T13:41Z"
-    },
-    {
-     "title": "Hva vi kan lære av uglene og et dypere natursyn",
+     "title": "Henry Bestons klassiske betraktninger om dyrenes sanseverden",
      "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
      "source": "The Marginalian",
-     "summary": "Gjennom Henry Bestons klassiske tekster utforskes hvordan et visere og mer mystisk syn på dyrelivet kan berike vår forståelse av naturen.",
+     "summary": "Forfatter Henry Beston minner i sine tekster om at ugler og andre dyr besitter unike sanser som krever en dypere respekt for naturens eget liv.",
      "img": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/whatanowlknows_ackerman.jpg?fit=320%2C486&ssl=1",
-     "published": "2026-12-03T14:53Z"
+     "published": "2026-12-03T14:55Z"
     }
    ]
   },
@@ -156,28 +156,28 @@
    "name": "Psykologi",
    "stories": [
     {
-     "title": "Ny test kartlegger uærlighet i parforholdet",
-     "url": "https://www.psykologisk.no/nyheter/ny-test-avdekker-uaerlighet-i-parforholdet/165279",
-     "source": "Psykologisk.no",
-     "summary": "Danske forskere har utviklet en test som belyser ærlighet mellom partnere, noe fagfolk peker på som avgjørende for trygghet i relasjoner.",
-     "img": "https://image.psykologisk.no/134837.webp?imageId=134837&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-04T05:02Z"
-    },
-    {
-     "title": "Psykolog anbefaler dagbok over små, fine opplevelser",
+     "title": "Psykolog anbefaler å loggføre små hverdagsgleder",
      "url": "https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope",
      "source": "Psyche",
-     "summary": "En psykolog gir råd om å notere ned bittesmå positive hverdagsglimt i en egen bok, og forklarer hvorfor vanen styrker den mentale helsen.",
+     "summary": "En psykolog gir råd om å føre en dagbok over bittesmå lysglimt i hverdagen for å trene opp oppmerksomheten og bygge psykisk robusthet.",
      "img": "https://images.aeonmedia.co/images/d60eef59-f2f2-4914-ab18-640de840f855/making-a-tiny-awesome-things-journal-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-     "published": "2026-12-02T11:02Z"
+     "published": "2026-12-02T11:05Z"
     },
     {
-     "title": "Slik kan du møte tvangstanker og usikkerhet på en bedre måte",
-     "url": "https://www.psykologisk.no/nyheter/tvangstanken-er-ikke-problemet-det-er-hvordan-du-moter-den/165205",
+     "title": "Forskere har utviklet ny metode for å måle tillit i parforhold",
+     "url": "https://www.psykologisk.no/nyheter/ny-test-avdekker-uaerlighet-i-parforholdet/165279",
      "source": "Psykologisk.no",
-     "summary": "Psykologspesialist Ida Holo forklarer hvordan man kan håndtere overdreven grubling og tvil ved å endre måten man forholder seg til tankene på.",
-     "img": "https://image.psykologisk.no/165220.webp?imageId=165220&x=0.00&y=3.62&cropw=100.00&croph=84.87&heightx=41.98&heighty=0.00&heightw=34.76&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-02T05:02Z"
+     "summary": "Danske forskere har utarbeidet en test som kan kartlegge hvordan uærlighet og relasjonell utrygghet påvirker et parforhold.",
+     "img": "https://image.psykologisk.no/134837.webp?imageId=134837&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
+     "published": "2026-12-04T05:04Z"
+    },
+    {
+     "title": "Kjedsomhet kan henge sammen med dårligere søvnvaner",
+     "url": "https://www.psykologisk.no/nyheter/lett-for-a-kjede-deg-da-kan-sovnen-bli-darligere/165070",
+     "source": "Psykologisk.no",
+     "summary": "En ny studie viser at personer som lett opplever kjedsomhet oftere sliter med søvnen, gjerne som følge av svakere søvnhygiene.",
+     "img": "https://image.psykologisk.no/165075.webp?imageId=165075&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
+     "published": "2026-12-02T17:04Z"
     }
    ]
   },
@@ -186,27 +186,27 @@
    "name": "Helse og trening",
    "stories": [
     {
-     "title": "FHI oppsummerer kunnskapen om ultraprosessert mat",
+     "title": "Ny app med avspenning ga færre smertedager for migrenepasienter",
+     "url": "https://gemini.no/2026/12/fikk-faerre-dager-med-migrene-og-mindre-smerter-med-ny-app/",
+     "source": "Gemini",
+     "summary": "En app som måler kroppens signaler og veileder pasienter i avspenningsøvelser har gitt deltakere i en studie færre dager med migrene.",
+     "img": "https://gemini.no/wp-content/uploads/2023/06/nordicbraintech-094-1-265x152.jpg",
+     "published": "2026-12-03T06:41Z"
+    },
+    {
+     "title": "Dette sier forskningen om ultraprosessert mat og helse",
      "url": "https://www.fhi.no/nyheter/2026/ultraprosessert-mat-kva-veit-vi-om-helseeffektane/",
      "source": "FHI",
-     "summary": "Folkehelseinstituttet redegjør for hva forskningen viser om ultraprosessert mat og helse, og peker på at kategorien rommer et svært bredt spekter av varer.",
-     "published": "2026-12-04T06:07Z",
+     "summary": "Folkehelseinstituttet oppsummerer kunnskapsgrunnlaget rundt ultraprosessert mat og peker på både påviste helserisikoer og spennvidden i matkategorien.",
+     "published": "2026-12-04T06:10Z",
      "img": "https://www.fhi.no/contentassets/569ae00510f54246b26c6d6abddb4378/e5bd97b0-c456-4d77-9e64-2d9e49dfd02e.png?preset=mainbodywidth&maxwidth=970&width=970"
     },
     {
-     "title": "Ny app gir migrenepasienter færre dager med smerte",
-     "url": "https://gemini.no/2026/12/fikk-faerre-dager-med-migrene-og-mindre-smerter-med-ny-app/",
-     "source": "Gemini",
-     "summary": "En app som leser av kroppens signaler og foreslår avspenningsøvelser, førte til en klar nedgang i migrenedager hos deltakerne i en tolvukers studie.",
-     "img": "https://gemini.no/wp-content/uploads/2023/06/nordicbraintech-094-1-265x152.jpg",
-     "published": "2026-12-03T06:39Z"
-    },
-    {
-     "title": "UiB-forskere vil forbedre behandlingen av diabetes",
+     "title": "Ny biologisk forståelse kan gi mer målrettet diabetesbehandling",
      "url": "https://www.uib.no/forskning/aktuelt/slik-vil-forskerne-endre-hvordan-vi-behandler-diabetes",
      "source": "UiB",
-     "summary": "Gjennom iDIA-initiativet ved Universitetet i Bergen arbeider forskere med å avdekke biologiske mekanismer for å skape mer målrettet diabetesbehandling.",
-     "published": "2026-12-02T09:45Z",
+     "summary": "Ved Universitetet i Bergen forskes det på de underliggende biologiske mekanismene bak diabetes for å utvikle mer persontilpassede behandlinger.",
+     "published": "2026-12-02T09:48Z",
      "img": "https://www.uib.no/sites/default/files/styles/large/public/2026-12/idia-team.jpg.avif?itok=QrYRwcq-"
     }
    ]
@@ -219,25 +219,25 @@
      "title": "Barnehage oppnådde tilnærmet null sykefravær på halvannet år",
      "url": "https://www.barnehage.no/arbeidsmiljo-ledelse-sykefravaer/har-tilnaermet-0-sykefravaer-pa-halvannet-ar/279843",
      "source": "Barnehage.no",
-     "summary": "Preg barnehage har kun registrert tre egenmeldingsdager på 18 måneder, noe ledelsen knytter til godt arbeidsmiljø og trivsel blant de ansatte.",
+     "summary": "Preg barnehage har kun registrert tre egenmeldingsdager på 18 måneder gjennom systematisk trivselsarbeid og et godt arbeidsmiljø.",
      "img": "https://image.barnehage.no/279848.webp?imageId=279848&x=0.00&y=19.86&cropw=100.00&croph=35.83&heightx=17.62&heighty=0.00&heightw=82.38&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-04T13:10Z"
+     "published": "2026-12-04T13:13Z"
     },
     {
      "title": "Internasjonal ærespris til norsk barnehageforsker",
      "url": "https://www.barnehage.no/forskning-priser/internasjonal-pris-til-norsk-barnehageforsker/279756",
      "source": "Barnehage.no",
-     "summary": "Professor Elin Eriksen Ødegaard har mottatt Habermaass-prisen for sin mangeårige innsats for at barn i barnehagen skal få medvirke i egen hverdag.",
+     "summary": "Professor Elin Eriksen Ødegaard er tildelt Habermaass-prisen for sitt mangeårige arbeid med å styrke barns medvirkning i barnehagen.",
      "img": "https://image.barnehage.no/279762.webp?imageId=279762&x=0.00&y=17.22&cropw=100.00&croph=47.78&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-04T10:47Z"
+     "published": "2026-12-04T10:49Z"
     },
     {
-     "title": "Slik kan samiske perspektiver bli en naturlig del av skolehverdagen",
+     "title": "Enkle grep for å gjøre samisk kultur naturlig i skolehverdagen",
      "url": "https://www.utdanningsnytt.no/kristin-gregers-eriksen-samisk/samiske-perspektiver-horer-hjemme-i-hverdagen/510528",
      "source": "Utdanningsnytt",
-     "summary": "Enkle grep i skole og barnehage kan bringe urfolksperspektiver inn i daglige aktiviteter og bidra til økt forsoning og forståelse.",
+     "summary": "Fagfolk viser hvordan små tilpasninger i undervisning og lek kan bidra til å gjøre samiske perspektiver til en naturlig del av barnas oppvekst.",
      "img": "https://image.utdanningsnytt.no/510532.jpg?imageId=510532&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1587&height=1587&format=jpg",
-     "published": "2026-12-03T11:21Z"
+     "published": "2026-12-03T11:24Z"
     }
    ]
   },
@@ -246,26 +246,26 @@
    "name": "Tro, ånd og ettertanke",
    "stories": [
     {
-     "title": "Tunsbergs nye biskop vil løfte frem menneskeverdet",
+     "title": "Ny biskop i Tunsberg vil fokusere på menneskeverdet",
      "url": "https://www.vl.no/nyheter/vi-kan-ikke-ramme-inn-gud/10667451",
      "source": "Vårt Land",
-     "summary": "Kristin Moen Saxegaard understreket i sin første tale som biskop at kirken skal være modig og peke på det hellige i hverdagen og i møte med andre mennesker.",
+     "summary": "Kristin Moen Saxegaard understreker etter tilsettingen at hun ønsker å være en samlende biskop som hever stemmen for menneskeverd.",
      "img": "https://image.vl.no/10668054.webp?imageId=10668054&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=700&format=jpg",
-     "published": "2026-12-04T14:44Z"
+     "published": "2026-12-04T14:46Z"
     },
     {
-     "title": "Barry Magid om å finne ro i eget sinn",
-     "url": "https://tricycle.org/article/barry-magid-interview/",
-     "source": "Tricycle",
-     "summary": "Grunnleggeren av Ordinary Mind Zendo reflekterer over foreningen av psykoanalyse og zenbuddhisme, og kunsten å finne fred med tilværelsen slik den er.",
-     "img": "https://tricycle.org/wp-content/uploads/2026/12/261128_Tricycle_Magid-0297_FINAL_medium-625x417.jpg",
-     "published": "2026-12-04T11:02Z"
-    },
-    {
-     "title": "Stadig flere bruker kirken på hverdager",
+     "title": "Kirken samler flest mennesker til hverdagsaktiviteter",
      "url": "https://www.kirken.no/nb-NO/om-kirken/aktuelt/kirker%20treffer%20flest%20i%20ukedagene/",
      "source": "Den norske kirke",
-     "summary": "Tall fra Den norske kirke viser at dobbelt så mange benytter seg av kirkens tilbud og fellesskap i ukedagene sammenlignet med i helgene."
+     "summary": "Nye tall viser at dobbelt så mange benytter seg av kirkens tilbud på hverdager som i helgene, gjennom åpne møteplasser og fellesskap."
+    },
+    {
+     "title": "Å finne ro i sinnet slik det faktisk er",
+     "url": "https://tricycle.org/article/barry-magid-interview/",
+     "source": "Tricycle",
+     "summary": "Zen-grunnlegger Barry Magid deler refleksjoner om hvordan kombinasjonen av psykoanalyse og zen-meditasjon kan gi fred i møte med alderdom og hverdagsuro.",
+     "img": "https://tricycle.org/wp-content/uploads/2026/12/261128_Tricycle_Magid-0297_FINAL_medium-625x417.jpg",
+     "published": "2026-12-04T11:04Z"
     }
    ]
   },
@@ -274,28 +274,28 @@
    "name": "Kunst",
    "stories": [
     {
-     "title": "Kritikerveteran Hal Foster retter blikket mot selve kunstverket",
-     "url": "https://kunstkritikk.no/hal-foster-tar-en-u-sving/",
+     "title": "Ny Pushwagner-utstilling hylles for sitt treffsikre satireblikk",
+     "url": "https://www.vl.no/kultur/sjelfulle-repetisjoner/10651830",
+     "source": "Vårt Land",
+     "summary": "En fersk utstilling løfter frem nerven og engasjementet i Pushwagners ikoniske samfunnssatire.",
+     "img": "https://image.vl.no/10657878.jpg?imageId=10657878&panox=0.00&panoy=9.16&panow=100.00&panoh=71.67&heightx=23.89&heighty=0.00&heightw=41.43&heighth=100.00&width=1058&height=700&format=webp&format=jpg",
+     "published": "2026-12-04T09:46Z"
+    },
+    {
+     "title": "Kunstkritiker Hal Foster setter kunstverket foran institusjonen",
+     "url": "https://kunstkritikk.no/hal-foster-flips-his-script/",
      "source": "Kunstkritikk",
-     "summary": "Den innflytelsesrike kunstkritikeren har justert sitt perspektiv og velger nå å vurdere selve kunstverket før institusjonen rundt det.",
-     "published": "2026-12-04T11:14Z",
+     "summary": "Den anerkjente teoretikeren og kritikeren Hal Foster endrer kurs og vektlegger nå det konkrete kunstverket fremfor institusjonskritikk.",
+     "published": "2026-12-04T11:17Z",
      "img": "https://cdn.kunstkritikk.no/uploads/2026/12/Hal-Foster-Lecture-Samtale-01-978x652.jpeg"
     },
     {
-     "title": "Ny Pushwagner-utstilling høster ros for nerve og samfunnssatire",
-     "url": "https://www.vl.no/kultur/sjelfulle-repetisjoner/10651830",
-     "source": "Vårt Land",
-     "summary": "En fersk utstilling løfter frem kraften og dedikasjonen i Pushwagners kunstnerskap gjennom hans treffende samfunnskritiske motiver.",
-     "img": "https://image.vl.no/10657878.jpg?imageId=10657878&panox=0.00&panoy=9.16&panow=100.00&panoh=71.67&heightx=23.89&heighty=0.00&heightw=41.43&heighth=100.00&width=1058&height=700&format=webp&format=jpg",
-     "published": "2026-12-04T09:43Z"
-    },
-    {
-     "title": "Over 2400 historiske politiske plakater gjort tilgjengelig på nett",
+     "title": "Over 2400 historiske politiske plakater gjort tilgjengelige på nett",
      "url": "https://www.openculture.com/2026/12/view-2400-radical-political-posters-online.html",
      "source": "Open Culture",
-     "summary": "En omfattende digital samling lar publikum bla gjennom tusenvis av historiske plakater og gir et unikt innblikk i visuell agitasjonskunst.",
+     "summary": "En omfattende samling historiske plakater er digitalisert og åpnet gratis for allmennheten til glede for kunst- og historieinteresserte.",
      "img": "https://cdn8.openculture.com/wp-content/uploads/2015/07/labadiecollectionposter07.jpg",
-     "published": "2026-12-03T09:01Z"
+     "published": "2026-12-03T09:04Z"
     }
    ]
   },
@@ -304,28 +304,28 @@
    "name": "Musikk",
    "stories": [
     {
-     "title": "Metalbandet Vreid og Den Norske Opera forener krefter",
+     "title": "Metalbandet Vreid og Operaen går sammen på Tons of Rock",
      "url": "https://www.ballade.no/festival/stort-og-ambisiost-nar-metalbandet-vreid-og-operaen-motes-pa-tons-of-rock/",
      "source": "Ballade",
-     "summary": "Metalbandet Vreid og Operaen planlegger et felles storslått prosjekt på festivalen Tons of Rock til sommeren.",
+     "summary": "Sognametal-bandet Vreid skal samarbeide med Den Norske Opera om et ambisiøst musikalsk prosjekt på neste års Tons of Rock.",
      "img": "https://www.ballade.no/wp-content/uploads/2026/12/vreid-scaled.jpg",
-     "published": "2026-12-04T13:28Z"
+     "published": "2026-12-04T13:31Z"
     },
     {
-     "title": "Jason Moran og Trondheim Jazzorkester åpner Kongsbergjazz 2027",
+     "title": "Pianist Jason Moran åpner Kongsberg Jazzfestival 2027",
      "url": "https://jazzinorge.no/2026/12/04/moran-og-tjo-apner-kongsbergjazz-2027/",
      "source": "Jazz i Norge",
-     "summary": "Den anerkjente amerikanske pianisten Jason Moran slår seg sammen med Trondheim Jazzorkester for åpningskonserten på Kongsberg i 2027.",
-     "published": "2026-12-04T08:36Z",
+     "summary": "Den amerikanske stjernepianisten Jason Moran skal åpne Kongsberg Jazzfestival sammen med Trondheim Jazzorkester og Ole Morten Vågan.",
+     "published": "2026-12-04T08:39Z",
      "img": "https://jazzinorge.no/content/uploads/2026/12/TJO_Moran_Vagan_Foto_Anne-Valeur_-Kongsberg-slipp.jpg"
     },
     {
-     "title": "Cliff Richard setter britisk rekord med nytt listetopp-album",
+     "title": "Cliff Richard setter britisk rekord som eldste artist med listetopp",
      "url": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
      "source": "The Guardian (musikk)",
-     "summary": "Med sitt 48. studioalbum, «Only Number Ones», blir Cliff Richard den eldste mannlige artisten noensinne som topper den offisielle britiske albumlisten.",
+     "summary": "Cliff Richard har inntatt førsteplassen på den britiske albumlisten med sin 48. utgivelse og blir dermed tidenes eldste mannlige artist på topp.",
      "img": "https://i.guim.co.uk/img/media/018b314707d414e3847a1970b7072d0b9f5de122/0_186_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=f7e3224d9d64ed17c1f43d75ac116d27",
-     "published": "2026-12-04T18:01Z"
+     "published": "2026-12-04T18:04Z"
     }
    ]
   },
@@ -334,28 +334,28 @@
    "name": "Litteratur",
    "stories": [
     {
-     "title": "Forfatter Matthew Salesses om kunsten å skrive memoarer",
-     "url": "https://lithub.com/matthew-salesses-on-the-universality-of-non-universality/",
+     "title": "Skaperne bak Mercy Watson om gleden ved barnelitteratur",
+     "url": "https://lithub.com/the-eight-year-old-in-me-takes-over-kate-dicamillo-and-chris-van-dusen-on-creating-mercy-watson/",
      "source": "Literary Hub",
-     "summary": "Forfatteren deler innsikt om skrivehåndverk og hvordan personlige historier om sorg kan romme allmenne perspektiver.",
-     "img": "https://s26162.pcdn.co/wp-content/uploads/2026/12/clouds-768x438.jpg",
-     "published": "2026-12-04T09:01Z"
+     "summary": "Forfatter Kate DiCamillo og illustratør Chris Van Dusen forteller om sitt kreative samarbeid i forbindelse med lanseringen av en ny bok.",
+     "img": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Untitled-Design-2026-12-03T135245.054-768x432.png",
+     "published": "2026-12-04T08:40Z"
     },
     {
-     "title": "The Paris Review kårer månedens beste bokutdrag",
+     "title": "Oversikt over ukens best anmeldte nye bøker internasjonalt",
+     "url": "https://lithub.com/what-should-you-read-next-here-are-the-best-reviewed-books-of-the-week-18/",
+     "source": "Literary Hub",
+     "summary": "Literary Hub har samlet høydepunktene blant ukens nyutgivelser, inkludert nye verker av anerkjente forfattere som Colm Tóibín og Olga Tokarczuk.",
+     "img": "https://s26162.pcdn.co/wp-content/uploads/2026/12/A-Year-With-Gilbert-White-768x386.avif",
+     "published": "2026-12-04T08:38Z"
+    },
+    {
+     "title": "Redaktørene i The Paris Review deler sine bokfavoritter fra desember",
      "url": "https://www.theparisreview.org/blog/2026/12/04/bookmarks-december-new-releases/",
      "source": "The Paris Review",
-     "summary": "Tidsskriftets redaktører har samlet sine favorittpassasjer og høydepunkter fra nylig utgitte bøker i sin faste spalte.",
+     "summary": "I den faste spalten Bookmarks trekker redaksjonen frem sine personlige favorittpassasjer fra månedens ferske litterære utgivelser.",
      "img": "https://www.theparisreview.org/blog/wp-content/uploads/2026/12/december-bookmarks.png",
-     "published": "2026-12-04T15:01Z"
-    },
-    {
-     "title": "Renessansen fortalt på en ny måte i kortformat",
-     "url": "https://www.nytid.no/renessansen-som-kontinuitet-og-videreforing/",
-     "source": "Ny Tid",
-     "summary": "Unn Falkeid presenterer renessansen på 200 sider med vekt på kontinuitet, idéhistorie og tidsperiodens store sammenhenger.",
-     "published": "2026-12-04T23:01Z",
-     "img": "https://www.nytid.no/media/2026/12/84735_Renessansen-omslag.jpg"
+     "published": "2026-12-04T15:04Z"
     }
    ]
   },
@@ -364,28 +364,28 @@
    "name": "Film, scene og historie",
    "stories": [
     {
-     "title": "Østnorsk Filmsenter gir støtte til nye filmprosjekter om identitet",
+     "title": "Ny bok gir et friskt blikk på renessansens idéhistorie",
+     "url": "https://www.nytid.no/renessansen-som-kontinuitet-og-videreforing/",
+     "source": "Ny Tid",
+     "summary": "Unn Falkeid presenterer i en ny utgivelse renessansen på en tilgjengelig måte med vekt på historisk kontinuitet og videreføring.",
+     "published": "2026-12-04T23:04Z",
+     "img": "https://www.nytid.no/media/2026/12/84735_Renessansen-omslag.jpg"
+    },
+    {
+     "title": "Østnorsk Filmsenter deler ut midler til nye oppvekstfortellinger",
      "url": "https://rushprint.no/2026/12/ostnorsk-filmsenter-med-arets-siste-tildelingsrunde/",
      "source": "Rushprint",
-     "summary": "Flere nye prosjekter som utforsker identitet, oppvekst og kulturbakgrunn har fått tildelt midler i årets siste tildelingsrunde.",
-     "published": "2026-12-04T06:11Z",
+     "summary": "Årets siste tildelingsrunde fra Østnorsk Filmsenter støtter flere produksjoner som utforsker identitet og kulturell bakgrunn.",
+     "published": "2026-12-04T06:14Z",
      "img": "https://rushprint.no/wp-content/uploads/2026/12/siste-ar-sammen.jpeg"
     },
     {
-     "title": "San Diego Asian Film Festival feiret mangfoldig filmkunst",
+     "title": "San Diego Asian Film Festival feiret asiatisk filmkultur",
      "url": "https://www.rogerebert.com/festivals/reflections-on-the-2026-san-diego-asian-film-festival",
      "source": "RogerEbert.com",
-     "summary": "Årets utgave av filmfestivalen i San Diego løftet frem et bredt spekter av filmer og fortellinger fra den asiatiske diasporaen.",
+     "summary": "Filmfestivalen samlet regissører og publikum til en feiring av historiefortelling og kulturelt mangfold i den asiatiske diasporaen.",
      "img": "https://www.rogerebert.com/wp-content/uploads/2026/12/이상가족_10.jpg의-사본-1.jpg",
-     "published": "2026-12-04T14:01Z"
-    },
-    {
-     "title": "Platons fortelling om det tapte Atlantis utforskes på nytt",
-     "url": "https://www.openculture.com/2026/12/was-atlantis-real-platos-lost-civilization-and-the-search-for-its-ruins.html",
-     "source": "Open Culture",
-     "summary": "En gjennomgang av de historiske kildene ser på hvordan filosofen Platon opprinnelig formulerte myten om sivilisasjonen Atlantis.",
-     "img": "https://i.ytimg.com/vi/eAbS1zCbqMA/maxresdefault.jpg",
-     "published": "2026-12-03T10:03Z"
+     "published": "2026-12-04T14:04Z"
     }
    ]
   },
@@ -394,28 +394,28 @@
    "name": "Spill og hobby",
    "stories": [
     {
-     "title": "Superheltspillet Dispatch får ny sesong",
-     "url": "https://www.gamer.no/artikler/herlige-dispatch-far-enda-en-sesong/521477",
+     "title": "Gode gavetips og utstyrsanbefalinger til bordrollespillere",
+     "url": "https://www.gamer.no/artikler/her-finn-du-garantert-noko-rollespelaren-har-lyst-pa/521262",
      "source": "Gamer.no",
-     "summary": "Det interaktive superheltdramaet Dispatch fortsetter historien i en oppfølger som tar hensyn til valgene spilleren tok i første sesong.",
-     "img": "https://i.bo3.no/image/404503/Skjermbilde%25202026-12-05%2520075553.png?c=0&h=335&w=600",
-     "published": "2026-12-04T22:12Z"
+     "summary": "Gamer.no har gått gjennom årets beste rollespillutstyr for å veilede spillere og gavekjøpere før jul.",
+     "img": "https://i.bo3.no/image/404224/toppbilete.jpg?c=0&h=337&w=599",
+     "published": "2026-12-05T07:04Z"
     },
     {
-     "title": "Det originale Guild Wars får utvidelse etter nesten 20 år",
+     "title": "Det narrative superheltspillet «Dispatch» får sesong 2",
+     "url": "https://www.pressfire.no/artikkel/adhoc-lager-en-ny-sesong-av-dispatch",
+     "source": "Pressfire",
+     "summary": "Utviklerne bekrefter at det kritikerroste valgdrevne dramaspelet Dispatch fortsetter med en helt ny sesong.",
+     "img": "https://www.pressfire.no/storage/images/2026/12/04/21897/top_image.webp",
+     "published": "2026-12-05T04:15Z"
+    },
+    {
+     "title": "Originale Guild Wars får ny utvidelse nesten 20 år etter lansering",
      "url": "https://www.gamereactor.no/det-originale-guild-wars-far-sin-forste-utvidelse-pa-nesten-20-ar/",
      "source": "Gamereactor",
-     "summary": "ArenaNet har uventet annonsert utvidelsen «Afterlife» for det klassiske nettrollespillet Guild Wars, med planlagt lansering i januar 2027.",
+     "summary": "ArenaNet har uventet kunngjort en ny utvidelse for det klassiske rollespillet Guild Wars, med lanseringsdato i januar 2027.",
      "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png",
-     "published": "2026-12-04T10:00Z"
-    },
-    {
-     "title": "Nostalgisk tilbakeblikk på PC-klassikeren Thunderstrike fra 1990",
-     "url": "https://spillhistorie.no/2026/12/04/vga-himmelen-som-satte-amigaen-i-skyggen-et-gjensyn-med-thunderstrike/",
-     "source": "Spillhistorie.no",
-     "summary": "En spillhistorisk artikkel mimrer tilbake til hvordan spillets banebrytende VGA-grafikk ga nytt håp for PC-en som spillplattform.",
-     "img": "https://i0.wp.com/spillhistorie.no/wp-content/uploads/2026/12/thunderstrike.jpg?fit=300%2C150&ssl=1",
-     "published": "2026-12-04T14:15Z"
+     "published": "2026-12-04T10:03Z"
     }
    ]
   },
@@ -424,45 +424,45 @@
    "name": "Sport",
    "stories": [
     {
-     "title": "Ida Marie Hagen vant verdenscupåpningen i kombinert",
+     "title": "Ida Marie Hagen vant sesongens første verdenscuprenn i kombinert",
      "url": "https://www.nrk.no/sport/drommestart-for-suverene-ida-marie-hagen-_-vant-verdenscupstarten-1.18093192",
      "source": "NRK",
-     "summary": "Ida Marie Hagen var best i hoppbakken og kontrollerte konkurrentene trygt i langrennssporet i Granåsen, noe som sikret sesongens første verdenscupseier.",
+     "summary": "Ida Marie Hagen var best i hoppbakken og holdt unna for konkurrentene i skisporet da hun sikret seieren i Granåsen.",
      "img": "https://gfx.nrk.no/jq6q-2C4qjjad_n6-FRWtQyjC1eJwfKHr291624H87Dw.jpg",
-     "published": "2026-12-04T13:09Z"
+     "published": "2026-12-04T13:11Z"
     },
     {
-     "title": "Tripic med drømmescoring fra midtbanen i Vikings 5–3-seier",
-     "url": "https://www.vg.no/sport/i/nLAXy5/eliteserien-viking-vant-over-molde",
+     "title": "Stian Solberg scoret sitt fjerde NHL-mål for sesongen",
+     "url": "https://www.vg.no/sport/i/pMAm6j/solberg-scoret-sitt-fjerde-nhl-maal-for-sesongen",
      "source": "VG",
-     "summary": "Zlatko Tripic vartet opp med et spektakulært langskudd da Viking slo Molde i et målrikt oppgjør og opprettholdt presset i gullstriden.",
-     "img": "https://akamai.vgc.no/v2/images/d6c0034f-f6a6-3cd6-8bfd-546a5424f8c0?format=auto&w=1000&s=d3739b6b25852b408a5ae1717691de1536a03895",
-     "published": "2026-12-04T19:56Z"
+     "summary": "Den norske backen Stian Solberg noterte seg for scoring og fire taklinger da Anaheim Ducks beseiret Seattle.",
+     "img": "https://akamai.vgc.no/v2/images/c45b42ec-ef1d-3ae9-9378-67350c378cdc?format=auto&w=1000&s=9fcea368aacc7f74932c20d6029c8b4a4a49a548",
+     "published": "2026-12-05T07:26Z"
     },
     {
-     "title": "Torbjørn Heggem tilbake på banen for Bologna i Serie A",
-     "url": "https://www.nrk.no/sport/endelig-fikk-heggem-sjansen-1.18093388",
-     "source": "NRK",
-     "summary": "Den norske forsvarsspilleren ble byttet inn i andre omgang mot Roma og fikk sine første spilleminutter i den italienske toppdivisjonen på over en måned.",
-     "img": "https://gfx.nrk.no/MEcPi4JRhQC_wyscJLoMPQ_-vWjGvni2GZPpyl5hf_Jw.jpg",
-     "published": "2026-12-04T21:54Z"
+     "title": "Zlatko Tripic avgjorde med midtbanemål i åttemålsdrama",
+     "url": "https://www.aftenposten.no/sport/i/M53W9M/viking-holder-presset-paa-bodoeglimt-slo-molde-etter-kapteinens-droemmescoring",
+     "source": "Aftenposten",
+     "summary": "Viking vant 5–3 mot Molde i Eliteserien etter en drømmescoring fra midtbanen av kaptein Zlatko Tripic, og holder liv i gullkampen.",
+     "img": "https://akamai.vgc.no/v2/images/bc25e0d6-d08d-3bb6-9bd2-6aaeb566269a?format=auto&w=1000&s=74b856d04487602757ef08fed2e16a74d5592441",
+     "published": "2026-12-04T19:59Z"
     }
    ]
   }
  ],
  "stats": {
-  "total": 992,
+  "total": 998,
   "chosen": 45,
-  "notchosen": 232,
+  "notchosen": 237,
   "removed": {
-   "kjendis": 169,
-   "format": 30,
-   "gammel": 335,
+   "kjendis": 161,
+   "format": 28,
+   "gammel": 336,
    "krim": 61,
-   "konflikt": 18,
-   "uro": 37,
-   "sykdom": 37,
-   "betalt": 28
+   "konflikt": 26,
+   "uro": 35,
+   "sykdom": 36,
+   "betalt": 33
   }
  },
  "today": {
@@ -994,23 +994,23 @@
   "weather": {
    "oslo": {
     "temp": 1,
-    "min": 1,
-    "max": 4,
+    "min": 0,
+    "max": 3,
     "symbol": "cloudy",
     "rain6": 0.0
    },
    "kristiansand": {
-    "temp": 3,
-    "min": 2,
+    "temp": 4,
+    "min": 4,
     "max": 9,
     "symbol": "cloudy",
     "rain6": 0.0
    },
    "trondheim": {
-    "temp": 1,
-    "min": 1,
+    "temp": 0,
+    "min": -1,
     "max": 6,
-    "symbol": "partlycloudy_day",
+    "symbol": "lightrain",
     "rain6": 0.0
    },
    "tromso": {
@@ -1018,17 +1018,17 @@
     "min": 5,
     "max": 7,
     "symbol": "rain",
-    "rain6": 6.8
+    "rain6": 4.5
    },
    "bergen": {
     "temp": 7,
     "min": 7,
     "max": 9,
-    "symbol": "lightrain",
-    "rain6": 0.0
+    "symbol": "rain",
+    "rain6": 5.4
    },
    "stavanger": {
-    "temp": 6,
+    "temp": 7,
     "min": 6,
     "max": 9,
     "symbol": "lightrain",
