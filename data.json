@@ -1,33 +1,31 @@
 {
- "updated": "2026-12-06T14:22",
+ "updated": "2026-12-06T22:50",
  "categories": [
   {
    "id": "samfunn",
    "name": "Samfunn",
    "stories": [
     {
-     "title": "Hver femte deltidsansatt i butikk ønsker å arbeide mer",
-     "url": "https://e24.no/naeringsliv/i/oMA17B/hver-femte-deltidsansatt-i-butikk-vil-jobbe-mer",
-     "source": "E24",
-     "summary": "Andelen butikkmedarbeidere med under 50 prosent stilling har økt markant i løpet av de siste fem årene, viser en ny rapport.",
-     "img": "https://akamai.vgc.no/v2/images/d9141c07-9ebb-357e-bb68-c6e82b84e8c7?format=auto&w=1000&s=d72b84e52733b0135b23baaac88f67c2e043ac5e",
-     "published": "2026-12-06T13:17Z"
-    },
-    {
-     "title": "Vil bremse fraflytting i nord med ti tonn børstemark",
+     "title": "Vil skape nye arbeidsplasser i nord med lite kjent havbunnskilde",
      "url": "https://www.nrk.no/nordland/nord-noreg-kan-miste-10.000-unge_-forskar-meiner-vi-utdannar-for-fa-som-samson-1.18086089",
      "source": "NRK",
-     "summary": "Samson Vonen bygger opp en ny bedrift basert på en lite kjent ressurs på havbunnen for å skape nye arbeidsplasser i Nord-Norge.",
+     "summary": "Samson Vonen bygger en ny bedrift basert på børstemark for å motvirke fraflytting i Nord-Noreg.",
      "img": "https://gfx.nrk.no/voKi1SrO9-OwJ2O_MeIFDAPIPKMJxBw8nVAnZD-Pm-mg.jpg",
-     "published": "2026-12-06T11:33Z"
+     "published": "2026-12-06T11:35Z"
     },
     {
-     "title": "Eldsjel fra Nordland ble hedret i regjeringskvartalet",
-     "url": "https://www.nrk.no/artikkel/eldsjel-fra-nordland-vart-heidra-i-regjeringskvartalet-1534987",
-     "source": "NRK Nordland",
-     "summary": "En lokal ildsjel ble tildelt heder og ære av statsminister Jonas Gahr Støre og kultur- og likestillingsminister Lubna Jaffery.",
-     "img": "https://gfx.nrk.no/qx7Lccg4yb85Id6gFndIbgqx5vkWtst-aNU_7cLdfVyw.jpg",
-     "published": "2026-12-04T18:39Z"
+     "title": "Årlig julespel samlet fullsatt kirke",
+     "url": "https://www.vl.no/reportasje/ei-signing-for-kyrkja/10668779",
+     "source": "Vårt Land",
+     "summary": "Grefsen kyrkje var fullsett då SingAlong-koret inviterte til sitt tradisjonelle julespel for 16. året på rad.",
+     "img": "https://image.vl.no/10669485.webp?imageId=10669485&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=700&format=jpg",
+     "published": "2026-12-06T19:32Z"
+    },
+    {
+     "title": "Flere bruker kirken i ukedagene",
+     "url": "https://www.kirken.no/nb-NO/om-kirken/aktuelt/kirker%20treffer%20flest%20i%20ukedagene/",
+     "source": "Den norske kirke",
+     "summary": "Dobbelt så mange mennesker bruker kirken på ukedager sammenlignet med i helgene."
     }
    ]
   },
@@ -36,28 +34,28 @@
    "name": "Økonomi og næringsliv",
    "stories": [
     {
-     "title": "Scatec sikret kontrakt for stor batterilagring i Brasil",
+     "title": "Scatec skal bygge stor batteripark i Brasil",
      "url": "https://www.tu.no/energi/scatec-vant-kontrakt-for-batterilagring-i-brasil/7191948",
      "source": "Teknisk Ukeblad",
-     "summary": "Selskapet skal bygge et anlegg som kan levere 180 megawatt med strøm til det lokale strømnettet i fire timer.",
+     "summary": "Selskapet har vunnet en kontrakt for å levere et anlegg som kan forsyne strømnettet med 180 megawatt.",
      "img": "https://image.tu.no/7191951.webp?imageId=7191951&x=18.07&y=6.78&cropw=68.00&croph=48.68&heightx=37.24&heighty=7.93&heightw=25.43&heighth=61.29&width=1058&height=636&format=jpg",
-     "published": "2026-12-05T08:26Z"
+     "published": "2026-12-05T08:28Z"
     },
     {
-     "title": "Slik blir det enorme arveoppgjøret etter Warren Buffett",
+     "title": "Flere deltidsansatte i butikk ønsker seg større stillinger",
+     "url": "https://e24.no/naeringsliv/i/oMA17B/hver-femte-deltidsansatt-i-butikk-vil-jobbe-mer",
+     "source": "E24",
+     "summary": "En ny rapport viser at andelen butikkmedarbeidere med under 50 prosent stilling har økt markant over de siste fem årene.",
+     "img": "https://akamai.vgc.no/v2/images/d9141c07-9ebb-357e-bb68-c6e82b84e8c7?format=auto&w=1000&s=d72b84e52733b0135b23baaac88f67c2e043ac5e",
+     "published": "2026-12-06T13:19Z"
+    },
+    {
+     "title": "Slik organiseres det kommende arveoppgjøret for milliardformuen",
      "url": "https://e24.no/boers-og-finans/i/QrmEQV/slik-blir-arveoppgjoeret-etter-mangemilliardaeren",
      "source": "E24",
-     "summary": "Finansprofilens tre barn vil få ansvaret for å forvalte en av verdens aller største formuer.",
+     "summary": "Warren Buffetts tre barn får ansvaret for å forvalte en av verdens største formuer videre.",
      "img": "https://akamai.vgc.no/v2/images/b6e759ac-6574-3fd9-a9f7-cd5b03994e74?format=auto&w=1000&s=e4104d7b06ec81e61ba10150c7d7a2b2235cacc5",
-     "published": "2026-12-05T19:39Z"
-    },
-    {
-     "title": "Rett før jul ventes massivt innrykk hos Vinmonopolet",
-     "url": "https://e24.no/norsk-oekonomi/i/3B9Vj9/venter-polkaos-i-julen-55-000-kunder-i-timen",
-     "source": "E24",
-     "summary": "Vinmonopolet forbereder seg på å betjene rundt 400.000 kunder i løpet av én enkelt dag i førjulstiden.",
-     "img": "https://akamai.vgc.no/v2/images/e34674dd-bd22-3b04-a4bb-4b30660d40fc?format=auto&w=1000&s=6042674d874c12b0965d797c4c75a0a7a1a299d5",
-     "published": "2026-12-05T16:18Z"
+     "published": "2026-12-05T19:40Z"
     }
    ]
   },
@@ -66,28 +64,28 @@
    "name": "Vitenskap og teknologi",
    "stories": [
     {
-     "title": "Forskning viser hvordan Alpene og Himalaya lager eget regn under tørke",
+     "title": "Fjellkjeder kan skape sitt eget regn under tørke",
      "url": "https://www.forskning.no/klima-miljo-natur/alpene-og-himalaya-har-et-spesielt-triks-mot-torke/2748553",
      "source": "forskning.no",
-     "summary": "Nye studier avdekker at store fjellkjeder besitter en spesiell evne til å produsere nedbør i tørkeperioder.",
+     "summary": "Ny forskning viser at Alpene og Himalaya har en spesiell egenskap som bidrar til nedbør i tørkeperioder.",
      "img": "https://image.forskning.no/2748563.webp?imageId=2748563&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-05T23:01Z"
+     "published": "2026-12-05T23:03Z"
     },
     {
-     "title": "Norske forskere kan ha løst 150 år gammel gåte om hvorfor is er glatt",
+     "title": "Forskere kan ha løst 150 år gammel gåte om is",
      "url": "https://www.tu.no/klima/hvorfor-er-is-sa-glatt/7190020",
      "source": "Teknisk Ukeblad",
-     "summary": "To forskere ved Universitetet i Oslo har undersøkt de fysiske årsakene bak hvorfor isen oppleves som så glatt å ferdes på.",
+     "summary": "To forskere fra Universitetet i Oslo har undersøkt hvorfor is er så glatt, og funnet svar på fysikernes gamle spørsmål.",
      "img": "https://image.tu.no/7190032.webp?imageId=7190032&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=636&format=jpg",
-     "published": "2026-12-05T10:30Z"
+     "published": "2026-12-05T10:32Z"
     },
     {
-     "title": "Forskere avdekker høyst unike egenskaper ved egget",
-     "url": "https://www.forskning.no/dyreverden-fysikk/forskere-avdekker-unike-eggenskaper-de-er-fantastiske/2747455",
+     "title": "Derfor høres visse ord ut som det de betyr",
+     "url": "https://www.forskning.no/partner-sprak-universitetet-i-oslo/noen-ord-hores-ut-som-det-de-betyr-hvorfor-det/2745658",
      "source": "forskning.no",
-     "summary": "Nye undersøkelser viser at egget tåler store påkjenninger på måter få er klar over.",
-     "img": "https://image.forskning.no/2748176.webp?imageId=2748176&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-03T23:01Z"
+     "summary": "Språkforskere har sett nærmere på fenomenet hvor ord som for eksempel «stor» kler sin egen betydning.",
+     "img": "https://image.forskning.no/2745670.jpg?imageId=2745670&panox=0.00&panoy=0.33&panow=100.00&panoh=84.87&heightx=55.61&heighty=0.00&heightw=34.76&heighth=100.00&width=1058&height=582&format=webp&width=1058&height=684&format=webp&format=jpg",
+     "published": "2026-12-03T23:06Z"
     }
    ]
   },
@@ -96,28 +94,28 @@
    "name": "Kunstig intelligens",
    "stories": [
     {
-     "title": "Regissøren la inn eget KI-generert innhold i «Crusader Kings III»",
+     "title": "Innlemmet personlig skrivestil i strategispill",
      "url": "https://www.pressfire.no/artikkel/regissoren-la-inn-eget-ki-generert-innhold-i-crusader-kings-iii",
      "source": "Pressfire",
-     "summary": "– Min personlige skrivestil ligner veldig på hvordan mye KI-tekst høres ut.",
+     "summary": "En spillregissør valgte å bruke egne KI-genererte tekster i Crusader Kings III fordi stilen passet inn.",
      "img": "https://www.pressfire.no/storage/images/2026/12/05/21899/top_image.webp",
-     "published": "2026-12-05T10:59Z"
+     "published": "2026-12-05T11:01Z"
     },
     {
-     "title": "Jeg er lei ukritisk bruk av KI",
-     "url": "https://www.ballade.no/politikk-debatt/jeg-er-lei-ukritisk-bruk-av-ki/",
-     "source": "Ballade",
-     "summary": "Kan dere se opp fra skjermen og høre på oss, eller må vi skrive det på en KI-plakat for at dere skal få det med dere?",
-     "img": "https://www.ballade.no/wp-content/uploads/2026/12/Ingrid-Heline-Skore-Solberg-scaled.jpg",
-     "published": "2026-12-04T12:18Z"
-    },
-    {
-     "title": "YouTube fjerner inntektsmuligheter for AI-musikk",
+     "title": "YouTube fjerner inntektsmuligheter fra KI-musikk",
      "url": "https://stereogum.com/2526673/youtube-demonetizes-ai-music/news/",
      "source": "Stereogum",
-     "summary": "YouTube har innført demonetisering av musikk generert ved hjelp av kunstig intelligens.",
+     "summary": "Strømmeplattformen innfører nye endringer som gjelder demonetisering av kunstig generert musikk.",
      "img": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-2246142259.jpg?w=564",
-     "published": "2026-12-05T16:55Z"
+     "published": "2026-12-05T16:57Z"
+    },
+    {
+     "title": "Etterlyser mer omtanke i bruken av teknologi",
+     "url": "https://www.ballade.no/politikk-debatt/jeg-er-lei-ukritisk-bruk-av-ki/",
+     "source": "Ballade",
+     "summary": "Det rettes kritikk mot ukritisk bruk av kunstig intelligens og et ønske om mer menneskelig nærvær.",
+     "img": "https://www.ballade.no/wp-content/uploads/2026/12/Ingrid-Heline-Skore-Solberg-scaled.jpg",
+     "published": "2026-12-04T12:20Z"
     }
    ]
   },
@@ -126,28 +124,28 @@
    "name": "Natur og miljø",
    "stories": [
     {
-     "title": "Hva er best for naturen når et hus skal resirkuleres?",
-     "url": "https://gemini.no/2026/12/mest-klimavennlig-er-ikke-alltid-mest-miljovennlig/",
-     "source": "Gemini",
-     "summary": "Ny forskning fra Gemini viser at den mest klimavennlige metoden ikke alltid er den som gagner det omkringliggende miljøet mest.",
-     "img": "https://gemini.no/wp-content/uploads/2026/11/khin-su-su-kyaw-foto-ntnu-265x152.jpeg",
-     "published": "2026-12-04T13:40Z"
+     "title": "Osebergskipet har fått ny, historisk mast",
+     "url": "https://www.tu.no/bygg/osebergskipet-far-ny-mast-klar-for-siste-seilas-i-nytt-museum/7191993",
+     "source": "Teknisk Ukeblad",
+     "summary": "Skipet er gjort klart for sin siste seilas til det nye museet etter at masten ble rekonstruert basert på et overraskende funn.",
+     "img": "https://image.tu.no/7191996.webp?imageId=7191996&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=636&format=jpg",
+     "published": "2026-12-06T10:50Z"
     },
     {
-     "title": "Norsk bidrag gir mindre utslipp av klimagasser ved CERN",
+     "title": "Norske bidrag kutter utslipp ved CERN",
      "url": "https://gemini.no/2026/12/bidrar-til-mindre-utslipp-fra-cern/",
      "source": "Gemini",
-     "summary": "Et nyutviklet kjølesystem med norske teknologibidrag sørger for betydelig lavere utslipp ved forskningssenteret.",
+     "summary": "Et nyutviklet kjølesystem med norske komponenter gir betydelig lavere utslipp av klimagasser ved forskningssenteret.",
      "img": "https://gemini.no/wp-content/uploads/2026/12/kjoleanlegg-cern-foto-armin-hafner-ntnu-265x152.jpg",
-     "published": "2026-12-04T03:00Z"
+     "published": "2026-12-04T03:01Z"
     },
     {
-     "title": "Utforsker uglenes unike verden gjennom naturforfatterskap",
-     "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
-     "source": "The Marginalian",
-     "summary": "Naturforfatteren Henry Beston reflekterte over dyrs egenart og vår plass i livets nettverk i sine klassiske tekster.",
-     "img": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/whatanowlknows_ackerman.jpg?fit=320%2C486&ssl=1",
-     "published": "2026-12-03T14:52Z"
+     "title": "Sammenligner klimavennlighet og miljøpåvirkning",
+     "url": "https://gemini.no/2026/12/mest-klimavennlig-er-ikke-alltid-mest-miljovennlig/",
+     "source": "Gemini",
+     "summary": "Undersøkelser av resirkulering viser at det mest klimavennlige ikke alltid er det beste for den ytre naturen.",
+     "img": "https://gemini.no/wp-content/uploads/2026/11/khin-su-su-kyaw-foto-ntnu-265x152.jpeg",
+     "published": "2026-12-04T13:42Z"
     }
    ]
   },
@@ -156,28 +154,28 @@
    "name": "Psykologi",
    "stories": [
     {
-     "title": "Når andres følelser blir ditt konstante ansvar",
+     "title": "Når andres følelser blir ditt ansvar i relasjoner",
      "url": "https://www.psykologisk.no/nyheter/nar-andres-folelser-blir-ditt-ansvar/165394",
      "source": "Psykologisk.no",
-     "summary": "Mange som søker hjelp for å forstå egne følelser befinner seg i relasjoner der andre i liten grad tar ansvar for seg selv.",
+     "summary": "Mange som søker hjelp for å forstå egne følelser står i relasjoner hvor andre tar lite ansvar for seg selv.",
      "img": "https://image.psykologisk.no/165399.webp?imageId=165399&x=0.00&y=2.96&cropw=100.00&croph=84.87&heightx=32.09&heighty=0.00&heightw=34.76&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-06T05:01Z"
+     "published": "2026-12-06T05:02Z"
     },
     {
-     "title": "Ny test kan avdekke uærlighet i parforhold",
+     "title": "Ny metodikk for å undersøke ærlighet i parforhold",
      "url": "https://www.psykologisk.no/nyheter/ny-test-avdekker-uaerlighet-i-parforholdet/165279",
      "source": "Psykologisk.no",
-     "summary": "Danske forskere og parterapeuter har utviklet et verktøy som viser hvordan uærlighet påvirker relasjoner som allerede er utrygge.",
+     "summary": "Danske forskere og parterapeuter har sett på hvordan ærlighet påvirker relasjoner som allerede er utrygge.",
      "img": "https://image.psykologisk.no/134837.webp?imageId=134837&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-04T05:01Z"
+     "published": "2026-12-04T05:02Z"
     },
     {
-     "title": "Du trenger ikke gjøre deg fortjent til å høre til",
-     "url": "https://www.mindful.org/you-dont-have-to-earn-belonging/",
-     "source": "Mindful",
-     "summary": "Desember måned har en tendens til å gjøre livet om til en karakterbok, men tilhørighet krever ingen prestasjoner.",
-     "published": "2026-12-03T21:04Z",
-     "img": "https://www.mindful.org/content/uploads/Article-header_You-Dont-Have-to-Earn-Belonging-1.jpg"
+     "title": "Slik påvirker sosiale medier unges selvbilde tross skepsis",
+     "url": "https://www.forskning.no/barn-og-ungdom-helse-hogskolen-i-ostfold/unge-gjennomskuer-sosiale-medier-likevel-blir-de-pavirket/2743187",
+     "source": "forskning.no",
+     "summary": "Ungdom er klar over at algoritmene styrer innholdet, men lar seg likevel prege av idealer knyttet til kropp og helse.",
+     "img": "https://image.forskning.no/2743199.jpg?imageId=2743199&panox=0.00&panoy=0.00&panow=100.00&panoh=100.00&heightx=20.38&heighty=0.00&heightw=41.43&heighth=100.00&width=1058&height=478&format=webp&width=1058&height=478&format=webp&format=jpg",
+     "published": "2026-12-03T23:03Z"
     }
    ]
   },
@@ -186,20 +184,28 @@
    "name": "Helse og trening",
    "stories": [
     {
-     "title": "Hva vet vi egentlig om helseeffektene av ultraprosessert mat?",
-     "url": "https://www.fhi.no/nyheter/2026/ultraprosessert-mat-kva-veit-vi-om-helseeffektane/",
-     "source": "FHI",
-     "summary": "Folkehelseinstituttet oppsummerer at et høyt inntak kobles til økt risiko for sykdom i flere studier, samtidig som matvaregruppen favner vidt.",
-     "published": "2026-12-04T06:06Z",
-     "img": "https://www.fhi.no/contentassets/569ae00510f54246b26c6d6abddb4378/e5bd97b0-c456-4d77-9e64-2d9e49dfd02e.png?preset=mainbodywidth&maxwidth=970&width=970"
+     "title": "Vil bekjempe antibiotikaresistens med nanomedisin",
+     "url": "https://www.tu.no/helse/vil-bruke-nanomedisin-for-a-lose-antibiotikakrisen/7186114",
+     "source": "Teknisk Ukeblad",
+     "summary": "Oslo Met-forskere håper at små fettbobler fylt med antibiotika kan være en løsning på globale resistensutfordringer.",
+     "img": "https://image.tu.no/7186648.webp?imageId=7186648&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=636&format=jpg",
+     "published": "2026-12-06T15:40Z"
     },
     {
-     "title": "Nytt initiativ vil skape en helt ny forståelse av diabetes",
+     "title": "Nytt initiativ for å forstå diabetesutvikling bedre",
      "url": "https://www.uib.no/forskning/aktuelt/slik-vil-forskerne-endre-hvordan-vi-behandler-diabetes",
      "source": "UiB",
-     "summary": "iDIA-initiativet ved Universitetet i Bergen tar sikte på å avdekke nye biologiske mekanismer for hvordan diabetes utvikler seg.",
-     "published": "2026-12-02T09:44Z",
+     "summary": "Et forskningsprosjekt ved Universitetet i Bergen jobber med å avdekke de biologiske mekanismene bak sykdommen.",
+     "published": "2026-12-02T09:46Z",
      "img": "https://www.uib.no/sites/default/files/styles/large/public/2026-12/idia-team.jpg.avif?itok=QrYRwcq-"
+    },
+    {
+     "title": "Flere studier undersøker helseeffektene av ultraprosessert mat",
+     "url": "https://www.fhi.no/nyheter/2026/ultraprosessert-mat-kva-veit-vi-om-helseeffektane/",
+     "source": "FHI",
+     "summary": "FHI påpeker at høyt inntak knyttes til helserisiko, samtidig som matvaregruppen favner vidt.",
+     "published": "2026-12-04T06:08Z",
+     "img": "https://www.fhi.no/contentassets/569ae00510f54246b26c6d6abddb4378/e5bd97b0-c456-4d77-9e64-2d9e49dfd02e.png?preset=mainbodywidth&maxwidth=970&width=970"
     }
    ]
   },
@@ -208,28 +214,28 @@
    "name": "Barn og oppvekst",
    "stories": [
     {
-     "title": "Barnehage kan vise til tilnærmet null sykefravær på halvannet år",
+     "title": "Barnehage melder om svært lavt sykefravær over tid",
      "url": "https://www.barnehage.no/arbeidsmiljo-ledelse-sykefravaer/har-tilnaermet-0-sykefravaer-pa-halvannet-ar/279843",
      "source": "Barnehage.no",
-     "summary": "Med kun tre egenmeldingsdager på halvannet år vekker barnehagens lave fravær oppsikt, selv om lederen påpeker at det spiller inn flere faktorer.",
+     "summary": "En barnehage i landet kan vise til knapt noe fravær blant de ansatte i løpet av det siste halvannet året.",
      "img": "https://image.barnehage.no/279848.webp?imageId=279848&x=0.00&y=19.86&cropw=100.00&croph=35.83&heightx=17.62&heighty=0.00&heightw=82.38&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-04T13:09Z"
+     "published": "2026-12-04T13:11Z"
     },
     {
-     "title": "Slik kan mindfulness hjelpe foreldre når barna gir beskjed om at de har blitt såret",
-     "url": "https://www.mindful.org/when-your-child-tells-you-youve-hurt-them/",
-     "source": "Mindful",
-     "summary": "Teknikker for indre nærvær kan hjelpe foreldre med å håndtere egne reaksjoner som skam og defensivitet i møte med barnas følelser.",
-     "published": "2026-12-05T03:29Z",
-     "img": "https://www.mindful.org/content/uploads/Article-header_When-Your-Child-Tells-You-Youve-Hurt-Them.jpg"
-    },
-    {
-     "title": "Internasjonal pris til norsk barnehageforsker",
+     "title": "Internasjonal anerkjennelse til norsk barnehageforsker",
      "url": "https://www.barnehage.no/forskning-priser/internasjonal-pris-til-norsk-barnehageforsker/279756",
      "source": "Barnehage.no",
-     "summary": "Professor Elin Eriksen Ødegaard er hedret for sitt langsiktige arbeid for barns medvirkning i barnehagen.",
+     "summary": "Professor Elin Eriksen Ødegaard er hedret for sitt arbeid med barns medvirkning i barnehagen.",
      "img": "https://image.barnehage.no/279762.webp?imageId=279762&x=0.00&y=17.22&cropw=100.00&croph=47.78&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-04T10:46Z"
+     "published": "2026-12-04T10:47Z"
+    },
+    {
+     "title": "Flere inspektører enn rektorer i norske skoler",
+     "url": "https://www.utdanningsnytt.no/skoleledelse-skoleleder/mellomlederboomen/510311",
+     "source": "Utdanningsnytt",
+     "summary": "Statistikk viser at det for første gang er registrert flere årsverk for undervisningsinspektører enn for rektorer.",
+     "img": "https://image.utdanningsnytt.no/510641.jpg?imageId=510641&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1587&height=954&format=jpg",
+     "published": "2026-12-05T05:29Z"
     }
    ]
   },
@@ -238,26 +244,28 @@
    "name": "Tro, ånd og ettertanke",
    "stories": [
     {
-     "title": "Tradisjon med pilegrimsvandring i mai",
+     "title": "Tradisjon med felles pilegrimsvandring om våren",
      "url": "https://buddhistforbundet.no/pilegrimsvandring-med-buddhistforbundet-29-30-mai-2027/",
      "source": "Buddhistforbundet",
-     "summary": "Buddhistforbundet inviterer til sin faste helsevandring for å samle deltakere i fellesskap og indre ro.",
-     "published": "2026-12-05T19:11Z",
+     "summary": "Buddhistforbundet inviterer til sin faste helsevandring i vakre omgivelser for å skape samhold og ro.",
+     "published": "2026-12-05T19:13Z",
      "img": "https://buddhistforbundet.no/wp-content/uploads/2026/12/Pilgrimene-har-ankommet-Lotustempelet-1024x768.png"
     },
     {
-     "title": "Kirker i Norge har flest besøkende i ukedagene",
-     "url": "https://www.kirken.no/nb-NO/om-kirken/aktuelt/kirker%20treffer%20flest%20i%20ukedagene/",
-     "source": "Den norske kirke",
-     "summary": "Dobbelt så mange mennesker bruker kirkens rom på hverdager sammenliknet med helgens store merkedager."
-    },
-    {
-     "title": "Tusenvis av år med visdom om å være snill mot hverandre",
+     "title": "Visdom fra antikken til moderne tid om vennlighet",
      "url": "https://www.themarginalian.org/2026/12/04/kindness/",
      "source": "The Marginalian",
-     "summary": "Diktere og tenkere fra Marcus Aurelius til Einstein har reflektert over menneskehetens dypeste kilder til godhet.",
+     "summary": "Poeter og filosofer gjennom to tusen år har utforsket kildene til vår dypeste medmenneskelighet.",
      "img": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2008/10/treebrain.jpg?w=680&ssl=1",
-     "published": "2026-12-05T03:16Z"
+     "published": "2026-12-05T03:18Z"
+    },
+    {
+     "title": "Kombinasjonen av sang og stillhet i buddhistisk praksis",
+     "url": "https://tricycle.org/article/chanting-meditation-mark-herrick/",
+     "source": "Tricycle",
+     "summary": "Forskjellige uttrykk for meditasjon og resitasjon utfyller hverandre i den daglige praksisen.",
+     "published": "2026-12-05T11:03Z",
+     "img": "https://tricycle.org/wp-content/uploads/2026/12/MRWPBN-1-scaled.jpg"
     }
    ]
   },
@@ -266,28 +274,28 @@
    "name": "Kunst",
    "stories": [
     {
-     "title": "Fuglelyder til kaffen blant årets største kunstdesserter",
-     "url": "https://kunstkritikk.no/6-desember-8/",
-     "source": "Kunstkritikk",
-     "summary": "Direktøren for Nordnorsk Kunstmuseum trekker fram lytteopplevelser og hverdagsøyeblikk som høydepunkter.",
-     "published": "2026-12-06T11:41Z",
-     "img": "https://cdn.kunstkritikk.no/uploads/2026/12/32-Vinterbilde-1-1-978x652.jpeg"
-    },
-    {
-     "title": "Vellykket utstilling løfter frem Pushwagners samfunnssatire",
+     "title": "Gjensyn med Pushwagners samfunnssatire i ny utstilling",
      "url": "https://www.vl.no/kultur/sjelfulle-repetisjoner/10651830",
      "source": "Vårt Land",
-     "summary": "En ny anmeldelse hedrer en treffsikker utstilling som viser fram nerven i kunstnerens unike strek og samfunnsengasjement.",
+     "summary": "En aktuell kunstutstilling løfter fram nerven og det dedikerte arbeidet i Pushwagners verker.",
      "img": "https://image.vl.no/10657878.jpg?imageId=10657878&panox=0.00&panoy=9.16&panow=100.00&panoh=71.67&heightx=23.89&heighty=0.00&heightw=41.43&heighth=100.00&width=1058&height=700&format=webp&format=jpg",
-     "published": "2026-12-04T09:42Z"
+     "published": "2026-12-04T09:44Z"
     },
     {
-     "title": "Nordnorsk Kunstmuseum-direktørens beste kunstopplevelse",
-     "url": "https://kunstkritikk.no/6-december-8/",
+     "title": "Naturlyder rangert høyt blant årets kunstopplevelser",
+     "url": "https://kunstkritikk.no/6-desember-8/",
      "source": "Kunstkritikk",
-     "summary": "Stina Högkvist, direktør ved Nordnorsk Kunstmuseum, trekker frem fuglesang og kaffedrikking som en av sine beste kunstopplevelser for 2026.",
-     "published": "2026-12-06T11:40Z",
+     "summary": "Direktøren for Nordnorsk Kunstmuseum trakk fram fuglelyder kombinert med kaffe som et personlig høydepunkt.",
+     "published": "2026-12-06T11:43Z",
      "img": "https://cdn.kunstkritikk.no/uploads/2026/12/32-Vinterbilde-1-1-978x652.jpeg"
+    },
+    {
+     "title": "Utforsker arkitekturen og historien bak Tel Avivs fasader",
+     "url": "https://www.nytid.no/den-hvide-by-har-en-sort-bagside/",
+     "source": "Ny Tid",
+     "summary": "En bok av arkitekten Sharon R. belyser historiske lag bak byens kjente Bauhaus-bygninger.",
+     "published": "2026-12-05T09:30Z",
+     "img": "https://www.nytid.no/media/2026/10/white-city-black_city-architecture-and-war-in-tel-aviv-and-jaffa-sharon-rotbard-pluto-press-9780745350936.jpg"
     }
    ]
   },
@@ -296,28 +304,28 @@
    "name": "Musikk",
    "stories": [
     {
-     "title": "Metalbandet Vreid og Operaen i historisk samarbeid på Tons of Rock",
-     "url": "https://www.ballade.no/festival/stort-og-ambisiost-nar-metalbandet-vreid-og-operaen-motes-pa-tons-of-rock/",
+     "title": "Ibsens «Brand» blir til opera i Bergen",
+     "url": "https://www.ballade.no/opera/ibsens-brand-blir-opera-i-jubileumsaret-2028/",
      "source": "Ballade",
-     "summary": "Operasjef Randi Stene omtaler det ambisiøse møtet mellom metall og opera som en potensiell episk opplevelse.",
-     "img": "https://www.ballade.no/wp-content/uploads/2026/12/vreid-scaled.jpg",
-     "published": "2026-12-04T13:27Z"
+     "summary": "Bergen Nasjonale Opera setter opp Henrik Ibsens verk i forbindelse med 200-årsjubileet for dikterens fødsel.",
+     "img": "https://www.ballade.no/wp-content/uploads/2026/12/DSC06399-scaled.jpg",
+     "published": "2026-12-06T15:23Z"
     },
     {
-     "title": "Jason Moran og Trondheim Jazzorkester åpner Kongsbergjazz 2027",
+     "title": "Norsk Komponistforening delte ut priser for mangfold",
+     "url": "https://www.ballade.no/priser-og-tildelinger/norsk-komponistforening-hedret-opphavere-utovere-og-storre-mangfold-i-repertoar/",
+     "source": "Ballade",
+     "summary": "Årets verk, utøver og spesielle hederspriser ble delt ut under en helg med fokus på musikalsk bredde.",
+     "img": "https://www.ballade.no/wp-content/uploads/2026/12/NKF_2026_vinnere-6_websize.jpg",
+     "published": "2026-12-06T16:45Z"
+    },
+    {
+     "title": "Stjernepianist åpner jazzfestival i Kongsberg",
      "url": "https://jazzinorge.no/2026/12/04/moran-og-tjo-apner-kongsbergjazz-2027/",
      "source": "Jazz i Norge",
-     "summary": "Den amerikanske stjernepianisten går sammen med det norske orkesteret og Ole Morten Vågan for å starte neste års festival.",
-     "published": "2026-12-04T08:35Z",
+     "summary": "Jason Moran gjester Kongsberg Jazzfestival sammen med Trondheim Jazzorkester og Ole Morten Vågan.",
+     "published": "2026-12-04T08:37Z",
      "img": "https://jazzinorge.no/content/uploads/2026/12/TJO_Moran_Vagan_Foto_Anne-Valeur_-Kongsberg-slipp.jpg"
-    },
-    {
-     "title": "Cliff Richard setter historisk rekord med nytt album",
-     "url": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
-     "source": "The Guardian (musikk)",
-     "summary": "Med sin 48. plate blir han den eldste mannlige artisten noensinne til å toppe den britiske albumlisten.",
-     "img": "https://i.guim.co.uk/img/media/018b314707d414e3847a1970b7072d0b9f5de122/0_186_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=f7e3224d9d64ed17c1f43d75ac116d27",
-     "published": "2026-12-04T18:00Z"
     }
    ]
   },
@@ -326,28 +334,28 @@
    "name": "Litteratur",
    "stories": [
     {
-     "title": "Her er årets beste bøker ifølge kritikerne",
+     "title": "Oversikt over årets mest minneverdige bokutgivelser",
      "url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
      "source": "The Guardian (bøker)",
-     "summary": "Oversikter byr på anbefalte romaner og biografier fra fremtredende forfattere utgitt i løpet av året.",
+     "summary": "Kritikere trekker frem sterke romaner og biografier som har preget bokåret.",
      "img": "https://i.guim.co.uk/img/media/304ad5a2fceccc5522c08c5d745b5bdd15621997/0_1485_3525_2820/master/3525.jpg?width=140&quality=85&auto=format&fit=max&s=7981470020a0afe48514444b7cc2322d",
-     "published": "2026-12-05T09:00Z"
+     "published": "2026-12-05T09:02Z"
     },
     {
-     "title": "Anbefalte fantasy-bøker for lange vinterkvelder",
-     "url": "https://www.npr.org/2026/12/05/nx-s1-6057177/npr-staff-recommend-standout-fantasy-reads-from-this-years-books-we-love",
+     "title": "Kåring av årets fineste bocomster",
+     "url": "https://lithub.com/lit-hub-weekly-november-30-december-4-2026/",
+     "source": "Literary Hub",
+     "summary": "Designdrivere har plukket ut de mest kreative og vellykkede bokomslagene fra året som har gått.",
+     "img": "https://s26162.pcdn.co/wp-content/uploads/2026/12/dumas-768x344.jpg",
+     "published": "2026-12-05T11:33Z"
+    },
+    {
+     "title": "Boktips for leselystne før årsskiftet",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6061955/npr-staffers-share-their-favorite-fiction-reads-of-2026",
      "source": "NPR Books",
-     "summary": "Medlemmer av literære staber deler sine beste boktips for lesere som vil kose seg innendørs.",
-     "published": "2026-12-05T12:40Z",
+     "summary": "Flere litteraturarbeidere deler sine personlige favoritter blant årets utgivelser i sjangeren skjønnlitteratur.",
+     "published": "2026-12-06T13:38Z",
      "img": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-    },
-    {
-     "title": "Blir framtiden kommunistisk?",
-     "url": "https://www.nytid.no/blir-framtiden-kommunistisk/",
-     "source": "Ny Tid",
-     "summary": "KOMMUNISME: Etter Sovjetunionens fall ble kommunismen avskrevet som et historisk feilgrep. Men nå som den vestlige kapitalismen sliter, spør Paul Mason i sin nye bok Reds om kommunismen likevel kan bli et alternativ. Er …",
-     "published": "2026-12-05T09:05Z",
-     "img": "https://www.nytid.no/media/2026/10/1.jpg"
     }
    ]
   },
@@ -356,28 +364,28 @@
    "name": "Film, scene og historie",
    "stories": [
     {
-     "title": "Østnorsk Filmsenter deler ut årets siste midler til nye prosjekter",
+     "title": "Filmtildelinger med fokus på identitet og oppvekst",
      "url": "https://rushprint.no/2026/12/ostnorsk-filmsenter-med-arets-siste-tildelingsrunde/",
      "source": "Rushprint",
-     "summary": "Flertallet av de tildelte film- og dramaprosjektene retter søkelyset mot oppvekstskildringer og kulturell identitet.",
-     "published": "2026-12-04T06:10Z",
+     "summary": "Flertallet av prosjektene som får støtte fra Østnorsk Filmsenter utforsker kulturell bakgrunn og unge menneskers vekst.",
+     "published": "2026-12-04T06:12Z",
      "img": "https://rushprint.no/wp-content/uploads/2026/12/siste-ar-sammen.jpeg"
     },
     {
-     "title": "Fulle saler hyllet Michael Caine under klassisk julefilmvisning",
-     "url": "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute",
-     "source": "The Guardian (film)",
-     "summary": "Filmelskere samlet seg for å synge med på den folkekjære julefilmen og minnes den Oscar-belønnede skuespilleren.",
-     "img": "https://i.guim.co.uk/img/media/e31ad57f26cfd9d91cce779465b7ce74399142dd/0_297_2603_2083/master/2603.jpg?width=140&quality=85&auto=format&fit=max&s=f81a130c1e168bf028c2c2da7931af0c",
-     "published": "2026-12-05T12:00Z"
+     "title": "Feiring av asias diaspora på filmfestival",
+     "url": "https://www.rogerebert.com/festivals/reflections-on-the-2026-san-diego-asian-film-festival",
+     "source": "RogerEbert.com",
+     "summary": "Årets filmfestival i San Diego satte søkelys på historier og levende miljøer fra den asiatiske filmverdenen.",
+     "img": "https://www.rogerebert.com/wp-content/uploads/2026/12/이상가족_10.jpg의-사본-1.jpg",
+     "published": "2026-12-04T14:02Z"
     },
     {
-     "title": "Vurdering av ukens britiske kinolameringer",
-     "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/05/yay-or-nay-guardian-film-critics-on-this-weeks-uk-cinema-releases",
-     "source": "The Guardian (film)",
-     "summary": "The Guardians filmkritikere tar for seg ukens nye kinofilmer, som byr på generasjon Z-frustrasjon, animert film-noir, Eric Cantona og David Leans filmkunst.",
-     "img": "https://i.guim.co.uk/img/media/1390982f9c3b630e4c5cda92847066bb99ff4d42/0_108_1080_864/master/1080.png?width=140&quality=85&auto=format&fit=max&s=806d505d6a6ed4397eff15d84f082451",
-     "published": "2026-12-05T06:00Z"
+     "title": "Tilbakeblikk på sovjetiske animasjonsfilmer",
+     "url": "https://www.openculture.com/2026/12/the-strange-world-of-soviet-animated-propaganda-films.html",
+     "source": "Open Culture",
+     "summary": "Historien om hvordan gamle animasjonsfilmer fungerte som visuelle uttrykk i en annen tid blir løftet fram.",
+     "img": "https://i.ytimg.com/vi/NIXrIH9i-qQ/maxresdefault.jpg",
+     "published": "2026-12-04T09:02Z"
     }
    ]
   },
@@ -386,28 +394,28 @@
    "name": "Spill og hobby",
    "stories": [
     {
-     "title": "Fortnite lanserer omfattende endringer og ny perspektivmodus",
+     "title": "Større oppdatering til populært skytespill",
      "url": "https://www.gamer.no/artikler/fortnite-infinite-bringer-omfattende-endringer-til-skytespillet/521484",
      "source": "Gamer.no",
-     "summary": "Utviklerne justerer det klassiske formatet og introduserer blant annet en midlertidig førstepersonsmodus for spillerne.",
+     "summary": "Utviklerne bak Fortnite endrer på formålet i battle royale-formatet og introduserer nye perspektiver.",
      "img": "https://i.bo3.no/image/404540/cmxan4ew00fke07oia0q12ujo.jpg?c=0&h=337&w=599",
-     "published": "2026-12-06T09:15Z"
+     "published": "2026-12-06T09:16Z"
     },
     {
-     "title": "Palworld kunngjør stor oppdatering basert på fansens ønsker",
-     "url": "https://www.gamereactor.no/palworld-1-1-oppdateringen-side-by-side-kommer-15-desember-bygget-pa/",
-     "source": "Gamereactor",
-     "summary": "Pocketpair slipper en ny oppdatering den 15. desember som er tungt preget av tilbakemeldinger fra spillmiljøet.",
-     "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f91d.png",
-     "published": "2026-12-06T10:55Z"
-    },
-    {
-     "title": "Ringenes Herre blir til et taktisk brettspill",
+     "title": "Klassisk brettspill lar deg gjenoppleve Ringenes Herre",
      "url": "https://www.gamer.no/artikler/kan-du-oydelegge-ringen/521439",
      "source": "Gamer.no",
-     "summary": "Brorskapets skjebne lar spillere prøve seg på oppgaven med å ødelegge den ene ringen i et nytt strategispill.",
+     "summary": "Brorskapets skjebne byr på taktiske utfordringer der målet er å ødelegge ringen i fellesskap.",
      "img": "https://i.bo3.no/image/404517/IMG_20261205_154003196.jpg?c=0&h=338&w=600",
-     "published": "2026-12-06T07:01Z"
+     "published": "2026-12-06T07:02Z"
+    },
+    {
+     "title": "Kommende oppdatering bygget på tilbakemeldinger fra spillere",
+     "url": "https://www.gamereactor.no/palworld-1-1-oppdateringen-side-by-side-kommer-15-desember-bygget-pa/",
+     "source": "Gamereactor",
+     "summary": "Pocketpair kunngjør at Palworld får en ny versjon fylt med funksjoner fansen har etterspurt.",
+     "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f91d.png",
+     "published": "2026-12-06T10:56Z"
     }
    ]
   },
@@ -416,45 +424,45 @@
    "name": "Sport",
    "stories": [
     {
-     "title": "Lotta Udnes Weng sikret sesongens første pallplass i Granåsen",
-     "url": "https://www.nrk.no/sport/weng-sikret-arets-forste-pallplass-_-karlsson-overlegen-i-granasen-1.18093869",
-     "source": "NRK",
-     "summary": "Frida Karlsson tok en overlegen seier på 20-kilometeren, men den norske langrennsutøveren kjempet seg inn til en sterk pallplass.",
-     "img": "https://gfx.nrk.no/1_7RMWTP8CjA8xsWhvGi4QuZChokc8gD_wJObToqbtVQ.jpg",
-     "published": "2026-12-06T12:22Z"
-    },
-    {
-     "title": "Norge klare for fotball-VM etter festaften på Ullevaal",
+     "title": "Norge sikret plass i fotball-VM etter storseier",
      "url": "https://www.aftenposten.no/sport/fotball/i/mMBW7E/norge-klare-for-fotball-vm-i-brasil-etter-sambafotball-paa-ullevaal",
      "source": "Aftenposten",
-     "summary": "Det norske kvinnelandslaget levnet ingen tvil og feide Wales av banen for å sikre en etterlengtet billett til neste sommers mesterskap.",
+     "summary": "De norske fotballkvinnene herjet på Ullevaal og tok en overlegen seier mot Wales.",
      "img": "https://akamai.vgc.no/v2/images/2c3c4900-930d-383a-a627-7d3b3c45eee2?format=auto&w=1000&s=205abb6c0066fa098ae6cc9cec1b694689bd58fc",
-     "published": "2026-12-05T17:52Z"
+     "published": "2026-12-05T17:54Z"
     },
     {
-     "title": "Juni Arnekleiv sikret norsk andreplass som superreserve",
-     "url": "https://www.nrk.no/sport/superreserve-arnekleiv-ga-norsk-2.-plass-1.18093873",
+     "title": "Heidi Weng sikret sesongens første pallplass i Granåsen",
+     "url": "https://www.nrk.no/sport/weng-sikret-sesongens-forste-pallplass-_-karlsson-overlegen-i-granasen-1.18093869",
      "source": "NRK",
-     "summary": "Et uventet banksignal på døren morgenen før rennet sendte Arnekleiv rett inn på stafettlaget i Hochfilzen til en pallplass.",
-     "img": "https://gfx.nrk.no/EskpzlbO3NQ7Qnm-Wh9ZQAF9NRVZ6e8M88Kr8oHfsAPw.jpg",
-     "published": "2026-12-06T11:37Z"
+     "summary": "Frida Karlsson tok seieren på 20-kilometeren, mens Weng kjempet seg inn til en sterk pallplassering.",
+     "img": "https://gfx.nrk.no/1_7RMWTP8CjA8xsWhvGi4QuZChokc8gD_wJObToqbtVQ.jpg",
+     "published": "2026-12-06T12:24Z"
+    },
+    {
+     "title": "Drama for HamKam og Sandefjord – nervepirrende serieavslutning venter",
+     "url": "https://www.nrk.no/sport/drama-for-hamkam-og-sandefjord-_-nervepirrende-serieavslutning-venter-1.18094024",
+     "source": "NRK",
+     "summary": "Sandefjord snøt HamKam for seieren med en sen utligning til 3-3 i Eliteserien. Dermed har begge lagene mye å spille om i siste serierunde. Sandefjord står med 31 poeng på 13.-plass og har ett poeng mer enn Kristiansund …",
+     "img": "https://gfx.nrk.no/fh2c5yOSUBvxJd0keK6_8A68w7rxS74qJCjBbG9TDHRg.jpg",
+     "published": "2026-12-06T20:24Z"
     }
    ]
   }
  ],
  "stats": {
-  "total": 984,
-  "chosen": 44,
-  "notchosen": 178,
+  "total": 981,
+  "chosen": 45,
+  "notchosen": 159,
   "removed": {
-   "kjendis": 153,
-   "format": 27,
-   "gammel": 387,
-   "krim": 53,
-   "konflikt": 27,
-   "uro": 39,
+   "kjendis": 169,
+   "format": 31,
+   "krim": 45,
+   "gammel": 398,
+   "konflikt": 30,
+   "uro": 36,
    "sykdom": 35,
-   "betalt": 41
+   "betalt": 33
   }
  },
  "today": {
@@ -1476,45 +1484,45 @@
   },
   "weather": {
    "oslo": {
-    "temp": 1,
+    "temp": -2,
     "min": -2,
-    "max": 1,
+    "max": -2,
     "symbol": "partlycloudy_day",
     "rain6": 0.0
    },
    "kristiansand": {
-    "temp": 6,
+    "temp": 1,
     "min": 1,
-    "max": 6,
-    "symbol": "partlycloudy_day",
+    "max": 1,
+    "symbol": "cloudy",
     "rain6": 0.0
    },
    "trondheim": {
     "temp": 6,
-    "min": 5,
-    "max": 7,
+    "min": 6,
+    "max": 6,
     "symbol": "lightrain",
-    "rain6": 2.0
+    "rain6": 0.0
    },
    "tromso": {
     "temp": 3,
     "min": 3,
-    "max": 4,
+    "max": 3,
     "symbol": "rain",
-    "rain6": 7.3
+    "rain6": 6.8
    },
    "bergen": {
     "temp": 6,
     "min": 6,
     "max": 6,
-    "symbol": "cloudy",
-    "rain6": 0.0
+    "symbol": "lightrain",
+    "rain6": 0.9
    },
    "stavanger": {
-    "temp": 6,
+    "temp": 4,
     "min": 4,
-    "max": 6,
-    "symbol": "partlycloudy_day",
+    "max": 4,
+    "symbol": "lightrain",
     "rain6": 0.0
    }
   },
