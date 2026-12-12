@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-11T15:58",
+ "updated": "2026-12-12T08:43",
  "categories": [
   {
    "id": "samfunn",
    "name": "Samfunn",
    "stories": [
     {
-     "title": "Regjeringen foreslår å tillate kino på søndagsformiddager",
-     "url": "https://rushprint.no/2026/12/kinoen-blir-mer-tilgjengelig-pa-sondager/",
-     "source": "Rushprint",
-     "summary": "Et nytt lovforslag vil endre helligdagsfredsloven slik at kinoer kan vise film før klokken 13 på søn- og helligdager uten å måtte søke om dispensasjon.",
-     "published": "2026-12-11T13:03Z",
-     "img": "https://rushprint.no/wp-content/uploads/2021/04/KH_2017_01_Kino_WebRes-24-690x461.jpeg"
-    },
-    {
-     "title": "Ny teknologi kan fjerne væskeforbudet på Gardermoen",
-     "url": "https://www.vg.no/nyheter/i/VxqWd3/snart-kan-vaesken-bli-liggende-i-vesken-paa-gardermoen",
+     "title": "Regjeringen sikter mot billigere månedskort i kollektivtrafikken",
+     "url": "https://www.vg.no/nyheter/i/53646X/lover-billigere-maanedskort-men-ikke-samme-pris-til-alle",
      "source": "VG",
-     "summary": "Nye skannere er på vei inn i sikkerhetskontrollen, noe som på sikt vil gjøre det mulig å la væske og elektronikk bli liggende i vesken.",
-     "img": "https://akamai.vgc.no/v2/images/79634274-4d26-39b5-af4d-f36bfa808fcc?format=auto&w=960&s=193fb65dcc69cf69a6c13cd1d16216a0ae06497b",
-     "published": "2026-12-11T13:56Z"
+     "summary": "Det legges opp til en nasjonal gjennomsnittspris på 499 kroner for månedskort. Den faktiske prisen vil variere etter hvor man reiser.",
+     "img": "https://akamai.vgc.no/v2/images/a493b703-62ba-30ee-8d56-8280d57489f3?format=auto&w=1000&s=c22ff1dd6a32cfe609a4f504e12550942d2e4218",
+     "published": "2026-12-11T19:49Z"
     },
     {
-     "title": "Flertall på Stortinget for å gi norsk språk sterkere vern i Grunnloven",
-     "url": "https://www.nrk.no/artikkel/fleirtal-for-a-endre-grunnlova-norsk-sprak-far-sterkare-vern-1535518",
-     "source": "NRK Vestland",
-     "summary": "Et bredt politisk flertall støtter et grunnlovsforslag som skal sikre det norske språket bedre beskyttelse for fremtiden.",
-     "img": "https://gfx.nrk.no/pNusnw8D7fYilfVNXG4-kQZcnB81qAl19NGhZojF-7ag.jpg",
-     "published": "2026-12-09T16:48Z"
+     "title": "Lofotkommunene får innføre turistskatt på overnatting",
+     "url": "https://www.nrk.no/artikkel/hele-lofoten-far-innfore-avgift-pa-overnatting-1535596",
+     "source": "NRK Nordland",
+     "summary": "Regjeringen åpner for at hele Lofoten kan innføre en felles avgift på overnattinger for tilreisende.",
+     "img": "https://gfx.nrk.no/q52sw6euqfp3tqKQ2Qq1wAPLIbqKXiTsHHG0M90SDoGg.jpg",
+     "published": "2026-12-10T11:30Z"
+    },
+    {
+     "title": "Stortinget stiller krav om egen strøm og konsesjon for datasentre",
+     "url": "https://www.nettavisen.no/nyheter/datasentre-stortinget-med-lang-kravliste-til-regjeringen/s/80-95-332327",
+     "source": "Nettavisen",
+     "summary": "Regjeringen må innen neste høst legge fram konkrete tiltak og vilkår for etablering av datasentre i Norge.",
+     "published": "2026-12-12T07:19Z",
+     "img": "https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1797059155000/nettav/2026/12/12/7/Google+sitt+gigantiske+datasenter+p+Gromstul+i+Skien+kommune.+Framtiden+for+nyetableringer+av+datas?chk=3189D2"
     }
    ]
   },
@@ -36,28 +36,28 @@
    "name": "Økonomi og næringsliv",
    "stories": [
     {
-     "title": "Nordland mottar store midler fra Havbruksfondet",
+     "title": "Nordland mottar den største utbetalingen fra Havbruksfondet",
      "url": "https://www.nrk.no/artikkel/nordland-er-den-store-vinneren-nar-havbruksfondet-fordeles-1535555",
      "source": "NRK Nordland",
-     "summary": "Nordland fylke og kommunene der blir de største mottakerne når årets utbetalinger fra Havbruksfondet nå fordeles.",
+     "summary": "Fylket kommer best ut når midlene fra Havbruksfondet nå fordeles til kystkommuner og fylker.",
      "img": "https://gfx.nrk.no/l1NmS9-3iqFyK_kkgmcamgw0JnRVfdKq9yqvm-zKrkRQ.jpg",
-     "published": "2026-12-10T08:41Z"
+     "published": "2026-12-10T08:43Z"
     },
     {
-     "title": "Et forsiktig forsvar av Norgesprisen",
-     "url": "https://www.forskning.no/kronikk-meninger-sosial-ulikhet/et-forsiktig-forsvar-av-norgesprisen/2751885",
-     "source": "forskning.no",
-     "summary": "KRONIKK: Det moderne Norge er bygget på billig strøm.",
-     "img": "https://image.forskning.no/2751899.webp?imageId=2751899&x=0.00&y=0.00&cropw=100.00&croph=71.67&heightx=15.61&heighty=0.00&heightw=41.43&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-10T23:04Z"
-    },
-    {
-     "title": "Lønnstrøbbel over hele landet – skyldes teknisk feil",
-     "url": "https://www.tv2.no/a/19524903",
+     "title": "Stor etterspørsel etter «Vedum-jakka» etter budsjettforhandlinger",
+     "url": "https://www.tv2.no/a/19522854",
      "source": "TV 2",
-     "summary": "Flere kommunalt ansatte våknet fredag til tom lønnskonto. Nå er utbetalingene i gang, bekrefter bankenes underleverandør Tieto overfor TV 2.",
-     "img": "https://www.cdn.tv2.no/images/?imageId=19524910&panoy=10.46&panox=0&panow=100&panoh=78.77&heighty=10.46&heightw=100&heighth=78.77&heightx=0&width=480",
-     "published": "2026-12-11T08:42Z"
+     "summary": "Klærne finansministeren bar under forhandlingene har vakt oppsikt, og forhandlere melder om at jakken nå rives bort fra hyllene.",
+     "img": "https://www.cdn.tv2.no/images/?imageId=19527104&panow=75.39&panoh=75.84&panoy=14.55&panox=3.35&heighty=14.55&heightx=3.35&heightw=75.39&heighth=75.84&width=480",
+     "published": "2026-12-12T01:04Z"
+    },
+    {
+     "title": "Teknologiaksjene løfter Wall Street",
+     "url": "https://e24.no/boers-og-finans/i/OyQweE/forsiktig-aapning-paa-wall-street",
+     "source": "E24",
+     "summary": "Amerikanske børser opplevde oppgang da ledende teknologiselskaper hentet inn tidligere kursfall.",
+     "img": "https://akamai.vgc.no/v2/images/0941bbac-f740-3b5a-9c8b-60ce358245df?format=auto&w=1000&s=b8d35ae2ed3c74daa86238c283a33542e5b5e56e",
+     "published": "2026-12-11T14:35Z"
     }
    ]
   },
@@ -66,28 +66,28 @@
    "name": "Vitenskap og teknologi",
    "stories": [
     {
-     "title": "Forskere forklarer sjelden perlemorsky i nord",
+     "title": "Avanserte tekniske systemer ruster Livsvitenskapsbygningen for toppforskning",
+     "url": "https://www.tu.no/bygg/kilometervis-med-kabler-og-ror-skal-sikre-forskning-i-verdensklasse/7193000",
+     "source": "Teknisk Ukeblad",
+     "summary": "Bak fasaden sørger kilometervis med rør og kabler for at det nye laboratoriebygget fungerer optimalt for banebrytende forskning.",
+     "img": "https://image.tu.no/7191763.webp?imageId=7191763&width=1058&height=636&format=jpg",
+     "published": "2026-12-12T04:04Z"
+    },
+    {
+     "title": "Forskere forklarer hvorfor perlemorskyer er sjeldnere i nord enn i sør",
      "url": "https://www.uib.no/forskning/aktuelt/sjelden-perlemor-i-nord",
      "source": "UiB",
-     "summary": "En spesiell forskjell skiller jordens to halvkuler, der perlemorskyer opptrer langt sjeldnere i nordlige strøk enn i sør.",
-     "published": "2026-12-11T10:13Z",
+     "summary": "En spesiell forskjell mellom jordens halvkuler gjør at de fargerike stratosfæriske skyene sjelden observeres på den nordlige halvkule.",
+     "published": "2026-12-11T10:15Z",
      "img": "https://www.uib.no/sites/default/files/styles/large/public/2026-12/Perlemor2_Foto_TheaSvensson.jpg.avif?itok=4NbsD5kG"
     },
     {
-     "title": "Borer to kilometer dyp energibrønn til skoleanlegg",
-     "url": "https://www.tu.no/energi/borer-2000-meter-dyp-energibronn-pa-rennesoy/7193697",
-     "source": "Teknisk Ukeblad",
-     "summary": "En ny energibrønn på Rennesøy skal etter planen dekke rundt 70 prosent av energibehovet til et helt skoleanlegg.",
-     "img": "https://image.tu.no/7193716.webp?imageId=7193716&width=1058&height=636&format=jpg",
-     "published": "2026-12-11T07:42Z"
-    },
-    {
-     "title": "Regjeringen må holde fingrene av forvaltningsfatet",
-     "url": "https://www.forskning.no/akademia-debattinnlegg-kilden/regjeringen-ma-holde-fingrene-av-forvaltningsfatet/2753262",
+     "title": "Biola setter tydelige spor i tarmens mikrobiom",
+     "url": "https://www.forskning.no/bakterier-mikrobiologi-partner/en-enkelt-matvare-setter-spor-i-bakterieprover-fra-tarmen/2742366",
      "source": "forskning.no",
-     "summary": "DEBATT: Regjeringens målrettede avvikling av Kilden kjønnsforskning reiser spørsmål om politisk detaljstyring og Forskningsrådets faglige uavhengighet, skriver Forskerforbundet.",
-     "img": "https://image.forskning.no/2753275.webp?imageId=2753275&x=0.00&y=0.00&cropw=100.00&croph=79.63&heightx=26.86&heighty=0.00&heightw=37.14&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-11T11:26Z"
+     "summary": "Forskere som undersøkte samspillet mellom virus og bakterier i tarmen, oppdaget klare avtrykk etter den syrnede melken.",
+     "img": "https://image.forskning.no/2742378.jpg?imageId=2742378&panox=0.00&panoy=0.00&panow=100.00&panoh=100.00&heightx=17.65&heighty=0.00&heightw=34.76&heighth=100.00&width=1058&height=478&format=webp&width=1058&height=478&format=webp&format=jpg",
+     "published": "2026-12-11T23:07Z"
     }
    ]
   },
@@ -96,28 +96,28 @@
    "name": "Kunstig intelligens",
    "stories": [
     {
-     "title": "KI-styring av trafikklys skal gi kortere bilkøer",
+     "title": "Kunstig intelligens skal gi mindre trafikk-kø i Oslo og Trondheim",
      "url": "https://gemini.no/2026/12/mindre-ko-nar-ki-far-styre-trafikklysene/",
      "source": "Gemini",
-     "summary": "Et nytt system der kunstig intelligens styrer trafikklysene testes nå i Oslo og Trondheim for å gi færre stopp og mindre ventetid.",
+     "summary": "Et nytt system der kunstig intelligens styrer trafikklysene testes nå ut for å redusere ventetid og køer i byene.",
      "img": "https://gemini.no/wp-content/uploads/2026/12/ring2_nett-1100x551n-265x152.jpg",
-     "published": "2026-12-10T03:02Z"
+     "published": "2026-12-10T03:04Z"
     },
     {
-     "title": "Slik kan oppmerksomt nærvær hjelpe oss å bruke KI klokt",
-     "url": "https://www.mindful.org/what-mindfulness-can-teach-us-about-using-ai-wisely/",
-     "source": "Mindful",
-     "summary": "Når kunstig intelligens endrer måten vi lærer og tenker på, kan kontemplative øvelser styrke grunnleggende menneskelige evner.",
-     "published": "2026-12-09T22:39Z",
-     "img": "https://www.mindful.org/content/uploads/Article-header_What-Mindfulness-Can-Teach-Us-About-Using-AI-Wisely.jpg"
-    },
-    {
-     "title": "KI på norsk: Dette kan vi lære av USA",
+     "title": "Norske forskere henter lærdom fra USAs arbeid med kunstig intelligens",
      "url": "https://gemini.no/2026/12/ki-pa-norsk-dette-kan-vi-laere-av-usa/",
      "source": "Gemini",
-     "summary": "Folk var misfornøyde med politikernes jobb med KI.",
+     "summary": "Erfaringer fra USA viser hvordan offentlig forvaltning og politikk kan tilpasse seg den raske utviklingen innen kunstig intelligens.",
      "img": "https://gemini.no/wp-content/uploads/2026/12/jensen-huang-donald-trump-foto-the-new-york-times-ntb-265x152.jpg",
-     "published": "2026-12-11T03:02Z"
+     "published": "2026-12-11T03:04Z"
+    },
+    {
+     "title": "Mindfulness kan lære oss klokere bruk av kunstig intelligens",
+     "url": "https://www.mindful.org/what-mindfulness-can-teach-us-about-using-ai-wisely/",
+     "source": "Mindful",
+     "summary": "Oppmerksomt nærvær og refleksjon kan hjelpe oss med å bevare viktige menneskelige egenskaper i en tid preget av automatisering.",
+     "published": "2026-12-09T22:42Z",
+     "img": "https://www.mindful.org/content/uploads/Article-header_What-Mindfulness-Can-Teach-Us-About-Using-AI-Wisely.jpg"
     }
    ]
   },
@@ -126,28 +126,28 @@
    "name": "Natur og miljø",
    "stories": [
     {
-     "title": "Organisasjoner ønsker jaktfrie nasjonalparker",
+     "title": "Organisasjoner ønsker 5–10 jaktfrie nasjonalparker på fastlandet",
      "url": "https://www.birdlife.no/naturforvaltning/nyheter/?id=4156",
      "source": "BirdLife Norge",
-     "summary": "Åtte natur- og dyrevernorganisasjoner har bedt regjeringen etablere 5–10 jaktfrie nasjonalparker for å gi ville dyr uforstyrrede fristeder.",
+     "summary": "Åtte natur- og dyrevernorganisasjoner foreslår å etablere friområder der ville dyr kan leve uforstyrret.",
      "img": "https://www.birdlife.no/thumbnails/88x88/innhold/bilder/2026/12/11/12955/lirype.jpg",
-     "published": "2026-12-11T00:02Z"
+     "published": "2026-12-11T00:04Z"
     },
     {
-     "title": "Helgevarselet lover drømmedager på Vestlandet",
-     "url": "https://www.bt.no/vaer/i/pMAzjX/slik-blir-vaeret-i-dag-faa-oppdatert-vaermelding-for-bergen",
-     "source": "Bergens Tidende",
-     "summary": "Værmeldingen inn mot helgen viser strålende utsikter med flotte vinterdager i vente.",
-     "img": "https://akamai.vgc.no/v2/images/9a08a172-dcb0-3e35-8f66-19510fda6425?format=auto&w=1000&s=815d8e9a6d2d752c74c9ee454f61fa6378975d97",
-     "published": "2026-12-11T05:27Z"
+     "title": "Borer 2000 meter dyp energibrønn på Rennesøy",
+     "url": "https://www.tu.no/energi/borer-2000-meter-dyp-energibronn-pa-rennesoy/7193697",
+     "source": "Teknisk Ukeblad",
+     "summary": "Den nye geoenergibrønnen skal forsyne et helt skoleanlegg med rundt 70 prosent av oppvarmings- og energibehovet.",
+     "img": "https://image.tu.no/7193716.webp?imageId=7193716&width=1058&height=636&format=jpg",
+     "published": "2026-12-11T07:45Z"
     },
     {
-     "title": "Nå har Norge en standard-elg, genetisk sett",
-     "url": "https://www.forskning.no/dna-dyreverden-partner/na-har-norge-en-standard-elg-genetisk-sett/2742348",
-     "source": "forskning.no",
-     "summary": "En ung elgokse fra Nordre Follo representerer den norske elgen.",
-     "img": "https://image.forskning.no/2742360.jpg?imageId=2742360&panox=0.00&panoy=0.00&panow=100.00&panoh=100.00&heightx=26.47&heighty=0.00&heightw=34.76&heighth=100.00&width=1058&height=582&format=webp&width=1058&height=684&format=webp&format=jpg",
-     "published": "2026-12-10T23:06Z"
+     "title": "Oljefelt ved iskanten forblir uberørt",
+     "url": "https://e24.no/energi-og-klima/i/Qrm40x/ingen-ville-ha-iskant-arealer",
+     "source": "E24",
+     "summary": "Ingen oljeselskaper søkte om lisenser i de sårbare iskantområdene i Barentshavet etter at grensene ble strammet inn.",
+     "img": "https://akamai.vgc.no/v2/images/6e9738fa-8b11-3bce-a037-f5c9679bda0c?format=auto&w=1000&s=71cce84a0b9cf710e5241632a3f84c6cf651e3a7",
+     "published": "2026-12-11T17:34Z"
     }
    ]
   },
@@ -156,28 +156,28 @@
    "name": "Psykologi",
    "stories": [
     {
-     "title": "Forskere ber arbeidsgivere satse mer på erfarne ansatte",
-     "url": "https://www.psykologisk.no/nyheter/eldre-ansatte-bor-pakobles-ikke-avvikles/165373",
+     "title": "Slik demper du spenninger i familien i høytiden",
+     "url": "https://www.psykologisk.no/nyheter/derfor-kan-familiekonflikter-bli-mer-betente-i-julen/165631",
      "source": "Psykologisk.no",
-     "summary": "Eldre arbeidstakere over 55 år opplever ofte at det er vanskelig å bytte jobb, men eksperter understreker verdien av erfaringen de bringer med seg.",
-     "img": "https://image.psykologisk.no/165387.webp?imageId=165387&x=0.00&y=0.33&cropw=100.00&croph=84.87&heightx=38.50&heighty=0.00&heightw=34.76&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-10T05:02Z"
+     "summary": "Parterapeut Eirin Ferstad Skoe anbefaler realistiske forventninger og bevissthet rundt gamle vanemønstre når storfamilien samles.",
+     "img": "https://image.psykologisk.no/165666.webp?imageId=165666&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
+     "published": "2026-12-12T05:04Z"
     },
     {
-     "title": "Fem enkle grep for å takle mørketiden bedre",
-     "url": "https://www.forskning.no/psykisk-helse-vinter/psykologens-5-tips-for-a-komme-deg-gjennom-morketiden/2748452",
-     "source": "forskning.no",
-     "summary": "Mange synes vintermørket er tungt, men enkle psykologiske triks og justeringer i hverdagen kan gjøre overgangen lettere.",
-     "img": "https://image.forskning.no/2748491.jpg?imageId=2748491&panox=0.00&panoy=0.00&panow=100.00&panoh=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=webp&format=jpg",
-     "published": "2026-12-08T23:03Z"
+     "title": "Forskning kartlegger hvorfor enkelte tiltrekkes av konspirasjonsteorier",
+     "url": "https://www.psykologisk.no/nyheter/derfor-tror-narsissister-oftere-pa-konspirasjonsteorier/165488",
+     "source": "Psykologisk.no",
+     "summary": "Forskere har undersøkt om behovet for å føle seg unik og overlegen påvirker troen på hemmelige sammensvergelser.",
+     "img": "https://image.psykologisk.no/165493.webp?imageId=165493&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
+     "published": "2026-12-09T17:04Z"
     },
     {
-     "title": "Hundre år gamle brev gir tidløse råd om selvutforskning",
-     "url": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
+     "title": "Et oppgjør med forestillingen om endelig avslutning i relasjoner",
+     "url": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
      "source": "The Marginalian",
-     "summary": "Brev fra en historisk dikter minner om verdien av å finne ro til å reflektere over hvem man er, i stedet for kun å fylle tiden med gjøremål.",
-     "img": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/02/laurariding_fourunpostedletters.jpg?fit=320%2C431&ssl=1",
-     "published": "2026-12-10T04:24Z"
+     "summary": "Refleksjoner over hvordan menneskelige relasjoner sjelden har bastante sluttpunkter, men stadig krever nye perspektiver og forståelse.",
+     "img": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/04/irismurdoch_theseathesea.jpg?fit=320%2C496&ssl=1",
+     "published": "2026-12-11T02:06Z"
     }
    ]
   },
@@ -186,28 +186,28 @@
    "name": "Helse og trening",
    "stories": [
     {
-     "title": "Flere korte spaserturer daglig gir merkbar effekt på blodsukkeret",
+     "title": "Høyt fiskeinntak henger sammen med lavere forekomst av depresjon",
+     "url": "https://www.psykologisk.no/nyheter/folk-som-spiser-mye-fisk-har-mindre-depresjon/165518",
+     "source": "Psykologisk.no",
+     "summary": "En ny kunnskapsoppsummering viser at et kosthold rikt på fisk er forbundet med redusert risiko for depressive symptomer og angst.",
+     "img": "https://image.psykologisk.no/165523.webp?imageId=165523&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=18.45&heighty=0.00&heightw=34.76&heighth=100.00&width=1058&height=478&format=jpg",
+     "published": "2026-12-10T17:04Z"
+    },
+    {
+     "title": "Flere korte spaserturer gjennom dagen gir gunstig blodsukkereffekt",
      "url": "https://www.forskning.no/blod-fedme-overvekt/folk-tok-flere-korte-spaserturer-daglig-forskerne-fant-interessant-virkning-pa-blodsukkeret/2748932",
      "source": "forskning.no",
-     "summary": "En ny studie viser at å dele opp daglig aktivitet i flere korte gåturer kan påvirke blodsukkeret positivt, selv med samme totale mengde bevegelse.",
+     "summary": "En studie viser at det å dele opp hverdagsaktiviteten i små etapper gjennom dagen kan påvirke blodsukkerreguleringen positivt.",
      "img": "https://image.forskning.no/2748984.jpg?imageId=2748984&panox=0.00&panoy=0.00&panow=100.00&panoh=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=webp&format=jpg",
-     "published": "2026-12-09T23:03Z"
+     "published": "2026-12-09T23:05Z"
     },
     {
-     "title": "God kondisjon henger sammen med lavere risiko for kroniske smerter",
-     "url": "https://www.forskning.no/forebyggende-helse-fysisk-aktivitet-ntnu/folk-med-god-kondis-har-sjeldnere-kroniske-smerter/2740763",
-     "source": "forskning.no",
-     "summary": "En 11 år lang oppfølgingsstudie av tusenvis av deltakere viser en tydelig sammenheng mellom god kondis og færre langvarige smerter.",
-     "img": "https://image.forskning.no/2740782.jpg?imageId=2740782&panox=0.00&panoy=0.00&panow=100.00&panoh=95.56&heightx=23.81&heighty=0.00&heightw=30.95&heighth=100.00&width=1058&height=482&format=webp&width=1058&height=478&format=webp&format=jpg",
-     "published": "2026-12-08T23:05Z"
-    },
-    {
-     "title": "Dropp akevitten om du vil unngå magevondt etter julematen",
-     "url": "https://www.godt.no/i/mQqW7q",
-     "source": "VG",
-     "summary": "Eksperter avliver myten om at akevitt hjelper fordøyelsen etter tunge måltider, og råder heller til å ta andre hensyn.",
-     "img": "https://akamai.vgc.no/v2/images/f0a907d9-86d0-4055-888e-6421a8d2b163?format=auto&w=1000&s=a9427c81cc7a3f3f478ff370124923142f5eec1e",
-     "published": "2026-12-11T12:51Z"
+     "title": "Ekspert forklarer hvorfor vekten øker raskt etter julebord",
+     "url": "https://www.tv2.no/a/19485897",
+     "source": "TV 2",
+     "summary": "Vektoppgang etter et festmåltid skyldes i hovedsak væskeopphopning fra salt og karbohydrater, og er ingen grunn til bekymring.",
+     "img": "https://www.cdn.tv2.no/images/?imageId=17173945&panow=100&panoh=100&panox=0&panoy=0&heightw=100&heighth=100&heighty=0&heightx=0&width=480",
+     "published": "2026-12-11T16:40Z"
     }
    ]
   },
@@ -216,28 +216,28 @@
    "name": "Barn og oppvekst",
    "stories": [
     {
-     "title": "På denne skolen lager elevene sine egne ukeplaner",
-     "url": "https://www.utdanningsnytt.no/montessori-pedagogikk/pa-denne-skolen-lager-elevene-sine-egne-ukeplaner/511990",
-     "source": "Utdanningsnytt",
-     "summary": "Ved Trondheim Montessori får elevene frihet til å forme og velge sine egne oppgaver, under forutsetning av at arbeidet blir gjort.",
-     "img": "https://image.utdanningsnytt.no/512000.jpg?imageId=512000&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1587&height=954&format=jpg",
-     "published": "2026-12-11T11:29Z"
-    },
-    {
-     "title": "Ny kortfilm utforsker morsrollens dype forandringer",
-     "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
-     "source": "Psyche",
-     "summary": "Filmen tar for seg begrepet 'matrescence' og de gjennomgripende biologiske, psykologiske og sosiale endringene en kvinne opplever ved å bli mor.",
-     "img": "https://images.aeonmedia.co/images/fc4f4ac9-9585-442c-9464-833ebcd2d369/matrescence-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-     "published": "2026-12-11T11:02Z"
-    },
-    {
-     "title": "Slik ivaretar barnehagen personvern under Lucia-feiringen",
+     "title": "Gode råd for personvern under barnehagens Lucia-feiring",
      "url": "https://www.barnehage.no/gir-tips-til-hvordan-barnehagen-kan-ivareta-personvern-pa-lucia/280016",
      "source": "Barnehage.no",
-     "summary": "Førskolelærere får konkrete råd om hvordan bilder og feiringer kan håndteres trygt og inkluderende i forkant av førjulsarrangementer.",
+     "summary": "Barnehager får veiledning i hvordan de kan håndtere fotografering og deling av bilder hensynsfullt når foreldre inviteres på førjulsfest.",
      "img": "https://image.barnehage.no/280021.webp?imageId=280021&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-10T10:29Z"
+     "published": "2026-12-10T10:31Z"
+    },
+    {
+     "title": "Viktigheten av tolketjenester i barnehagens foreldresamtaler",
+     "url": "https://www.barnehage.no/hvorfor-brukes-det-ikke-mer-tolk-i-foreldresamtalene-i-barnehagen/279831",
+     "source": "Barnehage.no",
+     "summary": "En pedagogisk leder belyser hvordan aktiv bruk av språktolk sikrer god dialog og inkludering av flerspråklige familier.",
+     "img": "https://image.barnehage.no/279837.webp?imageId=279837&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
+     "published": "2026-12-10T14:52Z"
+    },
+    {
+     "title": "Mener spesialpedagogikk bør styrkes i alle lærerutdanninger",
+     "url": "https://www.utdanningsnytt.no/laererutdanning-spesialpedagogikk-usn/alle-laerere-trenger-spesialpedagogisk-kompetanse/511697",
+     "source": "Utdanningsnytt",
+     "summary": "Fagfolk tar til orde for at kompetanse innen spesialpedagogikk må få en større og mer forpliktende plass i lærerstudiet.",
+     "img": "https://image.utdanningsnytt.no/511709.jpg?imageId=511709&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1587&height=1587&format=jpg",
+     "published": "2026-12-10T08:40Z"
     }
    ]
   },
@@ -246,26 +246,24 @@
    "name": "Tro, ånd og ettertanke",
    "stories": [
     {
-     "title": "Stavanger Gospel Company hedret for påskegudstjenester på NRK",
-     "url": "https://www.vl.no/nyheter/far-pris-for-tv-sendte-gudstjenester/10680161",
-     "source": "Vårt Land",
-     "summary": "Koret mottok prisen Medierosen 2026 fra Tro & Medier etter svært gode tilbakemeldinger på sine TV-gudstjenester.",
-     "img": "https://image.vl.no/10680243.webp?imageId=10680243&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=700&format=jpg",
-     "published": "2026-12-11T14:25Z"
+     "title": "Julefeiring forener kirker verden over",
+     "url": "https://www.kirken.no/nb-NO/om-kirken/aktuelt/jul-i-den-verdensvide-kirke/",
+     "source": "Den norske kirke",
+     "summary": "Den norske kirke mottar julehilsener fra samarbeidende menigheter over hele kloden som deler fellesskapet i høytiden."
     },
     {
-     "title": "Guidet meditasjon for å finne jording og ro i førjulstiden",
-     "url": "https://www.mindful.org/lara-grant-a-meditation-to-come-home-to-yourself/",
-     "source": "Mindful",
-     "summary": "En ny mindfulness-øvelse gir lytteren et verktøy til å hente seg inn og oppleve trygghet og kontakt med seg selv midt i julestria.",
-     "published": "2026-12-09T17:16Z",
-     "img": "https://www.mindful.org/content/uploads/12MM_Article_Lara-Grant_Come-Home-to-Yourself-This-Holiday-Season.jpg"
-    },
-    {
-     "title": "Ny biskop ønsker en åpen kirke for alle",
+     "title": "Ny biskop vil skape en kirke der alle kjenner seg hjemme",
      "url": "https://www.kirken.no/nb-NO/om-kirken/aktuelt/en%20kirke%20som%20er%20%C3%A5pen%20for%20alle/",
      "source": "Den norske kirke",
-     "summary": "Biskop Stig Lægdene har som overordnet mål at flest mulig skal kjenne tilhørighet og føle seg hjemme i Den norske kirke."
+     "summary": "Biskop Stig Lægdene fremhever åpenhet og inkludering som sitt fremste budskap for Den norske kirke."
+    },
+    {
+     "title": "Veiledet meditasjon for indre ro i julestriden",
+     "url": "https://www.mindful.org/lara-grant-a-meditation-to-come-home-to-yourself/",
+     "source": "Mindful",
+     "summary": "En enkel mindfulness-øvelse hjelper deg med å finne jording, trygghet og kontakt med deg selv når hverdagen oppleves hektisk.",
+     "published": "2026-12-09T17:18Z",
+     "img": "https://www.mindful.org/content/uploads/12MM_Article_Lara-Grant_Come-Home-to-Yourself-This-Holiday-Season.jpg"
     }
    ]
   },
@@ -274,28 +272,28 @@
    "name": "Kunst",
    "stories": [
     {
-     "title": "Kurator løfter frem tre trollbindende kunstutstillinger",
+     "title": "Tre utstillinger som trollbandt kuratoren",
      "url": "https://kunstkritikk.no/11-december-16/",
      "source": "Kunstkritikk",
-     "summary": "I en tilbakeblikk-serie trekker kurator Mariam Elnozahy frem tre utstillinger som ga et uforglemmelig inntrykk av historisk magi.",
-     "published": "2026-12-11T06:34Z",
+     "summary": "Kurator Mariam Elnozahy ser tilbake på tre magiske og minneverdige kunstopplevelser fra året som har gått.",
+     "published": "2026-12-11T06:37Z",
      "img": "https://cdn.kunstkritikk.no/uploads/2026/11/DancingProphet4-2.jpeg"
     },
     {
-     "title": "Statsråden hyller dristig og uvant arkitektur",
-     "url": "https://www.tu.no/bygg/dette-mener-statsraden-er-stilig-arkitektur/7193447",
-     "source": "Teknisk Ukeblad",
-     "summary": "Kommunalministeren trekker frem spennende stilblandinger i byrommet som berikende og visuelt engasjerende.",
-     "img": "https://image.tu.no/7193514.webp?imageId=7193514&width=1058&height=636&format=jpg",
-     "published": "2026-12-11T04:02Z"
+     "title": "Utforsker tyngdekraft og tilstedeværelse ved Trondheim Kunstmuseum",
+     "url": "https://kunstkritikk.no/gravitasjonen-varierer-med-avstanden-til-massen/",
+     "source": "Kunstkritikk",
+     "summary": "En ny utstilling tar for seg hvordan fysiske krefter, masse og geografi påvirker sanseopplevelsene våre.",
+     "published": "2026-12-09T14:09Z",
+     "img": "https://cdn.kunstkritikk.no/uploads/2026/12/2026_TKM_Ulmie_FotoLiliZaneta-1.jpeg"
     },
     {
-     "title": "Gleden over analog akttegning i et lokalt kunstmiljø",
-     "url": "https://www.theparisreview.org/blog/2026/12/09/unromantic-nudity-sam-mckinniss/",
-     "source": "The Paris Review",
-     "summary": "En skribent skildrer de berikende og skjermfrie opplevelsene med ukentlige tegnesamlinger i et lokalt kunstnerfellesskap.",
-     "img": "https://www.theparisreview.org/blog/wp-content/uploads/2026/12/img009-1024x791.jpg",
-     "published": "2026-12-09T15:23Z"
+     "title": "Forfatter Ocean Vuong debuterer med fotoutstilling i New York",
+     "url": "https://tricycle.org/article/ocean-vuong-photography-song/",
+     "source": "Tricycle",
+     "summary": "Utstillingen «Sống» utforsker nære og uventede detaljer i hverdagen sett gjennom den anerkjente poetens linse.",
+     "img": "https://tricycle.org/wp-content/uploads/2026/12/27-0182-35-625x417.jpg",
+     "published": "2026-12-10T11:04Z"
     }
    ]
   },
@@ -304,28 +302,28 @@
    "name": "Musikk",
    "stories": [
     {
-     "title": "Jim Pugh forener klassisk orkesterjazz med moderne varme",
+     "title": "Fredrik Arntsen Haga blir ny leder for Jazzfest",
+     "url": "https://jazzinorge.no/2026/12/10/ny-leder-i-jazzfest/",
+     "source": "Jazz i Norge",
+     "summary": "Produsenten tiltrer som konstituert daglig leder til våren og er allerede godt i gang med planleggingen av festivalprogrammet.",
+     "published": "2026-12-10T12:18Z",
+     "img": "https://jazzinorge.no/content/uploads/2026/12/Fredrik-A.-Haga.-Foto-Arne-Hauge.jpg"
+    },
+    {
+     "title": "Jim Pugh forener varme og orkesterjazz på sitt nye album",
      "url": "https://www.npr.org/2026/12/11/nx-s1-6060301/jim-pughs-new-american-symphonies-feels-both-vintage-and-current",
      "source": "NPR Music",
-     "summary": "Albumet 'New American Symphonies' roses for sin soniske rikdom og klanglige variasjon på tvers av sjangre.",
-     "published": "2026-12-11T13:01Z",
+     "summary": "Trombonistens utgivelse «New American Symphonies» roses for sin soniske rikdom og tidløse balanse mellom jazz og orkestermusikk.",
+     "published": "2026-12-11T13:04Z",
      "img": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
     },
     {
-     "title": "Ny videoantologi viser bredden i norsk musikk",
-     "url": "https://www.ballade.no/musikkvideo/ballade-video-evig-pust-og-stillhet/",
-     "source": "Ballade",
-     "summary": "Ballade presenterer en innholdsrik samling av ferske musikkvideoer fra en rekke ulike norske artister og sjangre.",
-     "img": "https://www.ballade.no/wp-content/uploads/2026/12/Skjermbilde-2026-12-10-kl.-09.48.28.png",
-     "published": "2026-12-11T07:02Z"
-    },
-    {
-     "title": "Kjente musikere deler sine favorittlåter til julestria",
-     "url": "https://www.theguardian.com/music/2026/dec/11/what-do-your-favourite-musicians-listen-to-at-christmas",
-     "source": "The Guardian (musikk)",
-     "summary": "Flere av årets mest profilerte artister forteller hva de selv setter på for å finne julefreden og senke skuldrene.",
-     "img": "https://i.guim.co.uk/img/media/08ec675cd405e9ee95fad0711f0313615f623c5d/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e30bfe5e6e9bc10cf0885341ca4c3973",
-     "published": "2026-12-11T05:02Z"
+     "title": "Olivia Dean sjarmerer publikum med Tiny Desk-konsert",
+     "url": "https://www.npr.org/2026/12/10/g-s1-155513/olivia-dean-tiny-desk-concert",
+     "source": "NPR Music",
+     "summary": "Den britiske soul- og popsangeren leverte et fengende og nært sett hos den kjente konsertserien til NPR.",
+     "published": "2026-12-10T17:03Z",
+     "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1125+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc2%2F58%2F11640cb9459e81ab0455f5ced84d%2F20260924-oliviadean-credit-zayrharodriguez-9.jpg"
     }
    ]
   },
@@ -334,28 +332,28 @@
    "name": "Litteratur",
    "stories": [
     {
-     "title": "Forfatterhyllest til uperfekte og personlige skrivevaner",
-     "url": "https://lithub.com/i-love-my-broken-inefficient-writing-system/",
+     "title": "MacKenzie Scott gir 7,5 millioner dollar til ideelle litteraturtiltak",
+     "url": "https://lithub.com/the-literary-arts-fund-has-received-a-7-5-million-gift-from-mackenzie-scott/",
      "source": "Literary Hub",
-     "summary": "En essayist deler med et smil sine egne lite strømlinjeformede rutiner og hvordan skrivegleden trives best uten rigide regler.",
-     "img": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Untitled-Design-2026-12-10T135942.118-768x432.png",
-     "published": "2026-12-11T09:02Z"
+     "summary": "Donasjonen går til The Literary Arts Fund for å styrke uavhengige forfattere og ideelle aktører i bokbransjen.",
+     "img": "https://s26162.pcdn.co/wp-content/uploads/2026/12/literaryartsfund-copy-768x432.jpg",
+     "published": "2026-12-11T17:57Z"
     },
     {
-     "title": "Tidligere upublisert George Smiley-novelle oppdaget i Oxford",
+     "title": "Ukjent John le Carré-kortroman funnet i Oxford",
      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
      "source": "The Guardian (bøker)",
-     "summary": "Forskere har funnet en bortgjemt fortelling skrevet av John le Carré i 1968, og boken skal nå utgis for første gang.",
+     "summary": "Verket «The End of the Line» fra 1968 inneholder den klassiske karakteren George Smiley og skal utgis til neste år.",
      "img": "https://i.guim.co.uk/img/media/7337748607251d488ed9e1dad3f90a9e9e086d2e/0_10_800_640/master/800.jpg?width=140&quality=85&auto=format&fit=max&s=2da3e684be186722693883057afc9c74",
-     "published": "2026-12-10T14:02Z"
+     "published": "2026-12-10T14:04Z"
     },
     {
-     "title": "Seks unike bøker som utfordrer den tradisjonelle leseopplevelsen",
+     "title": "Seks uvanlige bøker som utfordrer leseren",
      "url": "https://lithub.com/part-book-part-puzzle-six-great-works-of-ergodic-literature/",
      "source": "Literary Hub",
-     "summary": "Gjennomgang av såkalt ergodisk litteratur viser hvordan bøker utformet som gåter eller ikke-lineære tekster engasjerer leseren på nye måter.",
+     "summary": "En oversikt over fascinerende litterære verk der handlingen og boksidene er bygget opp som gåter og oppfordrer til interaktiv lesing.",
      "img": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Untitled-Design-2026-12-10T104614.931-768x432.png",
-     "published": "2026-12-11T08:56Z"
+     "published": "2026-12-11T08:59Z"
     }
    ]
   },
@@ -364,28 +362,28 @@
    "name": "Film, scene og historie",
    "stories": [
     {
-     "title": "NFI tildeler 54 millioner kroner til fire nye norske spillefilmer",
-     "url": "https://www.aftenposten.no/kultur/i/OyQwrl/fire-nye-spillefilmer-faar-54-millioner-kroner",
-     "source": "Aftenposten",
-     "summary": "Norsk filminstitutt avslutter året med store produksjonstilskudd til fire nye norske filmprosjekter.",
-     "img": "https://akamai.vgc.no/v2/images/031c9c29-d5ff-3d0c-a427-d4790a14f1ad?format=auto&w=1000&s=fb1ebc03cc4cd1942592c68efd9f96ff0fc8c90f",
-     "published": "2026-12-11T12:19Z"
+     "title": "Regjeringen vil tillate tidlige søndagskinoer uten dispensasjon",
+     "url": "https://rushprint.no/2026/12/kinoen-blir-mer-tilgjengelig-pa-sondager/",
+     "source": "Rushprint",
+     "summary": "Et nytt lovforslag fjerner kravet om å søke tillatelse for å vise film på kino før klokken 13 på søndager og helligdager.",
+     "published": "2026-12-11T13:06Z",
+     "img": "https://rushprint.no/wp-content/uploads/2021/04/KH_2017_01_Kino_WebRes-24-690x461.jpeg"
     },
     {
      "title": "Dag Johan Haugerud lager to nye filmer i tospann",
      "url": "https://rushprint.no/2026/12/dag-johan-haugerud-med-en-duett-filmer/",
      "source": "Rushprint",
-     "summary": "Den anerkjente regissøren skal lage to sammenknyttede filmer, der den første nå har sikret seg nødvendig produksjonsstøtte.",
-     "published": "2026-12-11T12:26Z",
+     "summary": "Den norske regissøren skal lage en filmduett, og det første prosjektet har nå mottatt produksjonsstøtte.",
+     "published": "2026-12-11T12:28Z",
      "img": "https://rushprint.no/wp-content/uploads/2022/05/xEYfcTv9RlugqqtI6MZSg_thumb_178b.jpg"
     },
     {
-     "title": "Maria Sødahl tildelt europeisk filmpris for spillefilmen «Paradis»",
-     "url": "https://rushprint.no/2026/12/maria-sodahl-er-tildelt-audentia-prisen/",
-     "source": "Rushprint",
-     "summary": "Den norske regissøren er tildelt Europarådets Audentia-pris, som hedrer fremragende kvinnelige filmskapere.",
-     "published": "2026-12-10T19:29Z",
-     "img": "https://rushprint.no/wp-content/uploads/2026/12/Eurimages-Audentia-Award2026_16_9_870_489News.jpeg"
+     "title": "Fire nye norske spillefilmer tildeles 54 millioner kroner",
+     "url": "https://www.aftenposten.no/kultur/i/OyQwrl/fire-nye-spillefilmer-faar-54-millioner-kroner",
+     "source": "Aftenposten",
+     "summary": "Norsk filminstitutt avslutter året med å bevilge omfattende produksjonsstøtte til fire nye kinofilmer.",
+     "img": "https://akamai.vgc.no/v2/images/031c9c29-d5ff-3d0c-a427-d4790a14f1ad?format=auto&w=1000&s=fb1ebc03cc4cd1942592c68efd9f96ff0fc8c90f",
+     "published": "2026-12-11T12:22Z"
     }
    ]
   },
@@ -394,28 +392,28 @@
    "name": "Spill og hobby",
    "stories": [
     {
-     "title": "Skaperne av «Sea of Stars» kunngjør nytt klassisk 3D-eventyr",
+     "title": "Spyro vender tilbake i nytt eventyr til våren",
+     "url": "https://www.gamer.no/artikler/spyro-flyr-igjen-i-april/521535",
+     "source": "Gamer.no",
+     "summary": "Plattformspillet «A Realm Beyond» med den kjente dragen har fått offisiell lanseringsdato i april.",
+     "img": "https://i.bo3.no/image/404983/ss_2be38c678bac7f556915e5773a82cef4e20b0419.1920x1080.jpg?c=0&h=337&w=599",
+     "published": "2026-12-12T06:08Z"
+    },
+    {
+     "title": "Skaperne av Sea of Stars satser på klassisk 3D-eventyr",
      "url": "https://www.pressfire.no/artikkel/sea-of-stars-skaperne-neste-spill-er-et-klassisk-3d-eventyr",
      "source": "Pressfire",
-     "summary": "Utviklerstudioet bak suksess-rollespillet er i gang med sitt neste prosjekt, et eventyrspill i full 3D.",
+     "summary": "Spillstudioet har annonsert sitt neste store prosjekt, som henter inspirasjon fra klassiske 3D-spillopplevelser.",
      "img": "https://www.pressfire.no/storage/images/2026/12/11/21950/top_image.webp",
-     "published": "2026-12-11T12:02Z"
+     "published": "2026-12-11T12:05Z"
     },
     {
-     "title": "Det prisbelønte samarbeidsspillet «It Takes Two» får oppfølger",
+     "title": "Prisbelønte «It Takes Two» får oppfølger",
      "url": "https://www.gamer.no/artikler/fantastiske-it-takes-two-far-en-oppfolger/521523",
      "source": "Gamer.no",
-     "summary": "En ny oppfølger er på vei der en far og datter legger ut på nye utfordrende eventyr sammen.",
+     "summary": "Samarbeidsspillet følger opp suksessen med et helt nytt eventyr sentrert rundt far og datter.",
      "img": "https://i.bo3.no/image/404712/ss_2ec52f036e2e25eabd10715b41986ed9c7beea56.1920x1080.jpg?c=0&h=337&w=599",
-     "published": "2026-12-11T07:25Z"
-    },
-    {
-     "title": "Gjenopplever snøballkamper i arkadeklassikeren «Snowdown»",
-     "url": "https://spillhistorie.no/2026/12/11/julekalender-luke-11-snowdown/",
-     "source": "Spillhistorie.no",
-     "summary": "Spillhistorie åpner en ny luke i sin julekalender og mimrer tilbake til et klassisk og uskyldig vintersportspill.",
-     "img": "https://i0.wp.com/spillhistorie.no/wp-content/uploads/2026/12/julekalender_11.jpg?fit=300%2C150&ssl=1",
-     "published": "2026-12-11T08:30Z"
+     "published": "2026-12-11T07:27Z"
     }
    ]
   },
@@ -424,45 +422,45 @@
    "name": "Sport",
    "stories": [
     {
-     "title": "Historisk tildeling på én milliard kroner til norsk idrett",
-     "url": "https://www.nrk.no/sport/milepael-for-norsk-idrett-_-far-en-milliard-i-tilskudd-1.18096028",
-     "source": "NRK",
-     "summary": "Norges idrettsforbund mottar et rekordstort tilskudd på 1000 millioner kroner fra overskuddet til Norsk Tipping.",
-     "img": "https://gfx.nrk.no/wMDB6qc18b2z85NC9lQM1gNwtYJQ80aKP6olQzpoTPeQ.jpg",
-     "published": "2026-12-11T11:50Z"
+     "title": "Karoline Knotten gikk inn til pallplass i verdenscupen",
+     "url": "https://www.aftenposten.no/sport/i/JnJ07J/nytt-topploep-av-knotten-skuffet-tandrevold-tok-til-taarene",
+     "source": "Aftenposten",
+     "summary": "Med feilfri skyting sikret den norske skiskytteren en sterk tredjeplass på sprinten i Le Grand Bornand.",
+     "img": "https://akamai.vgc.no/v2/images/9e3941b4-9ab6-386e-bafc-d72f93146045?format=auto&w=1000&s=69debb34e154bdd21c6f2e6d40eb300e04b6ff9d",
+     "published": "2026-12-10T15:23Z"
     },
     {
-     "title": "Klæbo kåret til årets sportsnavn etter storsesong",
-     "url": "https://www.nrk.no/sport/klaebo-hostet-ny-pris-etter-ol-sesongen-_-ble-arets-sportsnavn-1.18095897",
+     "title": "Norsk dobbeltseier i kombinert i Val di Fiemme",
+     "url": "https://www.nrk.no/sport/kombinert_-norsk-dobbeltseier-i-val-di-fiemme-1.18096144",
      "source": "NRK",
-     "summary": "Johannes Høsflot Klæbo mottar nok en hederstittel på tampen av året etter å ha dominert stort i skisporet.",
-     "img": "https://gfx.nrk.no/uHjx4r9dL9UaE_NFqoZEFQfE9G63hVRk3XD-bRFD9FJA.jpg",
-     "published": "2026-12-11T06:44Z"
+     "summary": "Ida Marie Hagen tettet luken i langrennet og tok sin tredje verdenscupseier for sesongen foran lagvenninnene.",
+     "img": "https://gfx.nrk.no/9UhYgB3BKPKBg6fufB0FwwtR7Op0y639Q4jCpA5FhBbA.jpg",
+     "published": "2026-12-11T16:57Z"
     },
     {
-     "title": "Viking-kaptein Zlatko Tripic forlenger kontrakten med to nye år",
-     "url": "https://www.vg.no/sport/i/5369ym/viking-kapteinen-forlenget-kontrakten",
+     "title": "Norges fotballkvinner møter Tyskland i VM-sluttspillet",
+     "url": "https://www.vg.no/sport/i/OyQwwO/vm-trekning-norge-skal-bryne-seg-paa-tyskland-i-gruppespillet",
      "source": "VG",
-     "summary": "Tripic har levert en strålende sesong for Stavanger-klubben og har nå bundet seg til en ny avtale ut 2028.",
-     "img": "https://akamai.vgc.no/v2/images/bd076cdf-30ec-30cc-bffd-269421c917aa?format=auto&w=1000&s=0559a280ca94787596f0a10b7db155ea5f20a4a5",
-     "published": "2026-12-11T13:55Z"
+     "summary": "Trekningen er klar, og det norske landslaget skal bryne seg på tysk motstand i neste års mesterskap.",
+     "img": "https://akamai.vgc.no/v2/images/8d9ca949-a4ee-3006-999a-242526e2858e?format=auto&w=1000&s=b90f4cfdc3cca8015c52f34fdfca6cb0a8b7c944",
+     "published": "2026-12-11T17:29Z"
     }
    ]
   }
  ],
  "stats": {
-  "total": 999,
+  "total": 994,
   "chosen": 45,
-  "notchosen": 232,
+  "notchosen": 221,
   "removed": {
-   "uro": 40,
-   "format": 28,
-   "kjendis": 170,
-   "krim": 63,
-   "gammel": 313,
+   "kjendis": 182,
+   "format": 25,
+   "uro": 34,
+   "krim": 64,
+   "gammel": 320,
    "konflikt": 36,
-   "sykdom": 37,
-   "betalt": 35
+   "sykdom": 33,
+   "betalt": 34
   }
  },
  "today": {
@@ -499,498 +497,6 @@
    }
   ],
   "power": {
-   "NO1": [
-    [
-     "00:00",
-     244.4
-    ],
-    [
-     "01:00",
-     237.4
-    ],
-    [
-     "02:00",
-     223.9
-    ],
-    [
-     "03:00",
-     215.4
-    ],
-    [
-     "04:00",
-     211.5
-    ],
-    [
-     "05:00",
-     206.2
-    ],
-    [
-     "06:00",
-     225.6
-    ],
-    [
-     "07:00",
-     257.4
-    ],
-    [
-     "08:00",
-     269.3
-    ],
-    [
-     "09:00",
-     267.6
-    ],
-    [
-     "10:00",
-     255.6
-    ],
-    [
-     "11:00",
-     239.5
-    ],
-    [
-     "12:00",
-     229.1
-    ],
-    [
-     "13:00",
-     225.6
-    ],
-    [
-     "14:00",
-     241.5
-    ],
-    [
-     "15:00",
-     256.9
-    ],
-    [
-     "16:00",
-     264.8
-    ],
-    [
-     "17:00",
-     271.6
-    ],
-    [
-     "18:00",
-     274.6
-    ],
-    [
-     "19:00",
-     272.4
-    ],
-    [
-     "20:00",
-     268.2
-    ],
-    [
-     "21:00",
-     265.9
-    ],
-    [
-     "22:00",
-     266.2
-    ],
-    [
-     "23:00",
-     262.2
-    ]
-   ],
-   "NO2": [
-    [
-     "00:00",
-     240.1
-    ],
-    [
-     "01:00",
-     234.1
-    ],
-    [
-     "02:00",
-     222.2
-    ],
-    [
-     "03:00",
-     214.2
-    ],
-    [
-     "04:00",
-     208.3
-    ],
-    [
-     "05:00",
-     205.0
-    ],
-    [
-     "06:00",
-     224.8
-    ],
-    [
-     "07:00",
-     260.4
-    ],
-    [
-     "08:00",
-     272.9
-    ],
-    [
-     "09:00",
-     271.5
-    ],
-    [
-     "10:00",
-     259.1
-    ],
-    [
-     "11:00",
-     240.2
-    ],
-    [
-     "12:00",
-     228.9
-    ],
-    [
-     "13:00",
-     224.9
-    ],
-    [
-     "14:00",
-     243.7
-    ],
-    [
-     "15:00",
-     260.7
-    ],
-    [
-     "16:00",
-     267.1
-    ],
-    [
-     "17:00",
-     274.9
-    ],
-    [
-     "18:00",
-     277.5
-    ],
-    [
-     "19:00",
-     275.5
-    ],
-    [
-     "20:00",
-     271.7
-    ],
-    [
-     "21:00",
-     270.1
-    ],
-    [
-     "22:00",
-     271.3
-    ],
-    [
-     "23:00",
-     267.0
-    ]
-   ],
-   "NO3": [
-    [
-     "00:00",
-     196.8
-    ],
-    [
-     "01:00",
-     182.8
-    ],
-    [
-     "02:00",
-     196.2
-    ],
-    [
-     "03:00",
-     194.7
-    ],
-    [
-     "04:00",
-     194.6
-    ],
-    [
-     "05:00",
-     196.0
-    ],
-    [
-     "06:00",
-     203.9
-    ],
-    [
-     "07:00",
-     227.1
-    ],
-    [
-     "08:00",
-     231.2
-    ],
-    [
-     "09:00",
-     227.0
-    ],
-    [
-     "10:00",
-     219.7
-    ],
-    [
-     "11:00",
-     230.7
-    ],
-    [
-     "12:00",
-     227.5
-    ],
-    [
-     "13:00",
-     229.6
-    ],
-    [
-     "14:00",
-     216.1
-    ],
-    [
-     "15:00",
-     217.1
-    ],
-    [
-     "16:00",
-     240.8
-    ],
-    [
-     "17:00",
-     239.8
-    ],
-    [
-     "18:00",
-     246.3
-    ],
-    [
-     "19:00",
-     241.9
-    ],
-    [
-     "20:00",
-     233.5
-    ],
-    [
-     "21:00",
-     225.9
-    ],
-    [
-     "22:00",
-     213.2
-    ],
-    [
-     "23:00",
-     208.4
-    ]
-   ],
-   "NO4": [
-    [
-     "00:00",
-     30.0
-    ],
-    [
-     "01:00",
-     30.5
-    ],
-    [
-     "02:00",
-     30.3
-    ],
-    [
-     "03:00",
-     30.6
-    ],
-    [
-     "04:00",
-     34.7
-    ],
-    [
-     "05:00",
-     82.7
-    ],
-    [
-     "06:00",
-     135.3
-    ],
-    [
-     "07:00",
-     161.5
-    ],
-    [
-     "08:00",
-     159.9
-    ],
-    [
-     "09:00",
-     155.2
-    ],
-    [
-     "10:00",
-     143.8
-    ],
-    [
-     "11:00",
-     142.2
-    ],
-    [
-     "12:00",
-     120.4
-    ],
-    [
-     "13:00",
-     117.9
-    ],
-    [
-     "14:00",
-     142.1
-    ],
-    [
-     "15:00",
-     149.8
-    ],
-    [
-     "16:00",
-     142.0
-    ],
-    [
-     "17:00",
-     161.0
-    ],
-    [
-     "18:00",
-     145.2
-    ],
-    [
-     "19:00",
-     128.8
-    ],
-    [
-     "20:00",
-     113.1
-    ],
-    [
-     "21:00",
-     95.4
-    ],
-    [
-     "22:00",
-     69.1
-    ],
-    [
-     "23:00",
-     53.8
-    ]
-   ],
-   "NO5": [
-    [
-     "00:00",
-     242.0
-    ],
-    [
-     "01:00",
-     235.4
-    ],
-    [
-     "02:00",
-     223.0
-    ],
-    [
-     "03:00",
-     215.3
-    ],
-    [
-     "04:00",
-     210.8
-    ],
-    [
-     "05:00",
-     205.8
-    ],
-    [
-     "06:00",
-     224.3
-    ],
-    [
-     "07:00",
-     255.4
-    ],
-    [
-     "08:00",
-     266.7
-    ],
-    [
-     "09:00",
-     264.9
-    ],
-    [
-     "10:00",
-     253.3
-    ],
-    [
-     "11:00",
-     239.0
-    ],
-    [
-     "12:00",
-     229.2
-    ],
-    [
-     "13:00",
-     226.1
-    ],
-    [
-     "14:00",
-     239.7
-    ],
-    [
-     "15:00",
-     254.1
-    ],
-    [
-     "16:00",
-     263.4
-    ],
-    [
-     "17:00",
-     269.7
-    ],
-    [
-     "18:00",
-     273.0
-    ],
-    [
-     "19:00",
-     270.7
-    ],
-    [
-     "20:00",
-     266.3
-    ],
-    [
-     "21:00",
-     263.8
-    ],
-    [
-     "22:00",
-     263.0
-    ],
-    [
-     "23:00",
-     258.7
-    ]
-   ]
-  },
-  "power_tomorrow": {
    "NO1": [
     [
      "00:00",
@@ -1482,50 +988,51 @@
     ]
    ]
   },
+  "power_tomorrow": {},
   "weather": {
    "oslo": {
-    "temp": 0,
-    "min": -4,
-    "max": 0,
-    "symbol": "clearsky_night",
+    "temp": -2,
+    "min": -5,
+    "max": -1,
+    "symbol": "clearsky_day",
     "rain6": 0.0
    },
    "kristiansand": {
-    "temp": 1,
-    "min": -4,
-    "max": 1,
-    "symbol": "clearsky_night",
+    "temp": -5,
+    "min": -5,
+    "max": -2,
+    "symbol": "fair_day",
     "rain6": 0.0
    },
    "trondheim": {
-    "temp": -1,
-    "min": -1,
-    "max": 0,
-    "symbol": "partlycloudy_night",
+    "temp": -4,
+    "min": -9,
+    "max": -4,
+    "symbol": "clearsky_day",
     "rain6": 0.0
    },
    "tromso": {
-    "temp": -6,
-    "min": -9,
-    "max": -6,
-    "symbol": "clearsky_night",
+    "temp": -7,
+    "min": -8,
+    "max": -7,
+    "symbol": "clearsky_polartwilight",
     "rain6": 0.0
    },
    "bergen": {
-    "temp": 2,
-    "min": 0,
-    "max": 2,
+    "temp": -1,
+    "min": -1,
+    "max": 1,
     "symbol": "clearsky_day",
     "rain6": 0.0
    },
    "stavanger": {
-    "temp": 3,
-    "min": 0,
-    "max": 3,
-    "symbol": "fair_day",
+    "temp": -2,
+    "min": -2,
+    "max": 2,
+    "symbol": "partlycloudy_day",
     "rain6": 0.0
    }
   },
-  "date": "2026-12-11"
+  "date": "2026-12-12"
  }
 }
