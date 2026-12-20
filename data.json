@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-20T01:53",
+ "updated": "2026-12-20T07:18",
  "categories": [
   {
    "id": "samfunn",
    "name": "Samfunn",
    "stories": [
     {
-     "title": "Årets trønder 2026: Her er kandidatene",
+     "title": "Stem fram Årets trønder 2026",
      "url": "https://www.nrk.no/artikkel/na-kan-du-stemme-fram-arets-tronder-2026-1535906",
      "source": "NRK Trøndelag",
-     "summary": "En rockeveteran, en kunstner, to varslere, en dirigent og en olympisk mester er nominert til tittelen Årets trønder 2026.",
+     "summary": "En rockeveteran, en kunstner, to Frosta-varslere, en dirigent og en olympisk mester er nominert til tittelen Årets trønder 2026.",
      "img": "https://gfx.nrk.no/xfJfyevt8geK3dAJvHtMgQsuD2WfaMekRLyQUbV4gkHQ.jpg",
-     "published": "2026-12-18T18:36Z"
+     "published": "2026-12-18T18:39Z"
     },
     {
-     "title": "Doblet salget av bussbilletter etter prisreduksjon",
-     "url": "https://www.nrk.no/artikkel/doblet-salget-etter-prisreduksjon-1536194",
-     "source": "NRK Nordland",
-     "summary": "Lavere priser har ført til en stor økning i antall reisende i Nordland, noe som beskrives som en stor seier for miljøet.",
-     "img": "https://gfx.nrk.no/uOZiJ8xy52TxyaZy3PzpIQx4KL4h5n8RHpT1h2EGBaFg.jpg",
-     "published": "2026-12-18T14:23Z"
+     "title": "Trondheim satser millioner på velferdsteknologi",
+     "url": "https://e24.no/norsk-oekonomi/i/53nL4z/moeter-eldreboelgen-med-millioninvesteringer",
+     "source": "E24",
+     "summary": "Trondheim har investert i ny velferdsteknologi for å møte fremtidens eldreomsorg med en prislapp som kan ende på hundrevis av millioner.",
+     "img": "https://akamai.vgc.no/v2/images/02f4c96a-9b23-37cf-8fbf-504344ceaa36?format=auto&w=1000&s=c72d900c32a816a840b9b65760353aaa7079b817",
+     "published": "2026-12-19T18:50Z"
     },
     {
-     "title": "Bane Nor bygger ny jernbanebru over Åkersvika",
-     "url": "https://www.nrk.no/artikkel/vil-bygge-14-meter-hoy-jernbanebru-over-akersvika-1536433",
-     "source": "NRK Innlandet",
-     "summary": "Etter en utsettelse i januar er det nå klart at Bane Nor går videre med den opprinnelige dobbeltsportraséen i Stange.",
-     "img": "https://gfx.nrk.no/omPXFwRlk9Un-T9SJI5lQACLPqQppPSGiBvjoUY37mAw.jpg",
-     "published": "2026-12-18T09:30Z"
+     "title": "Nye skilt på plass etter feilkjøringer på ny E6",
+     "url": "https://www.nrk.no/artikkel/flere-har-snudd-i-110-sonen-na-er-nye-skilt-pa-plass-1536472",
+     "source": "NRK Trøndelag",
+     "summary": "Etter at 14 bilister snudde og kjørte i feil kjøreretning på en ny E6-strekning, er det satt opp nye og tydeligere skilt.",
+     "img": "https://gfx.nrk.no/WaeK1jrLIHbwRuwxk99MjADPhAetfK0dkWmMYREap6Fg.jpg",
+     "published": "2026-12-18T17:14Z"
     }
    ]
   },
@@ -36,28 +36,28 @@
    "name": "Økonomi og næringsliv",
    "stories": [
     {
-     "title": "Trondheim investerer millioner i velferdsteknologi",
-     "url": "https://e24.no/norsk-oekonomi/i/53nL4z/moeter-eldreboelgen-med-millioninvesteringer",
+     "title": "Felles metode ga overraskende gode resultater for tre bedrifter",
+     "url": "https://www.tu.no/kunstig-intelligens/hva-har-brygging-av-ol-gjenbruk-av-motorsykkeldeler-og-maskinering-til-felles/7190145",
+     "source": "Teknisk Ukeblad",
+     "summary": "Brygging av øl, gjenbruk av motorsykkeldeler og maskinering har lite til felles, men tre bedrifter brukte samme KI-metode for å effektivisere driften med gode resultater.",
+     "img": "https://image.tu.no/7192554.webp?imageId=7192554&x=0.00&y=4.72&cropw=100.00&croph=71.67&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=636&format=jpg",
+     "published": "2026-12-20T04:04Z"
+    },
+    {
+     "title": "Stort innrykk av billigvarer fra Kina før jul",
+     "url": "https://www.tu.no/industri/hvert-minutt-far-vi-24-pakker-fra-kina-na-mot-jul-far-vi-enda-flere/7195230",
+     "source": "Teknisk Ukeblad",
+     "summary": "Mer enn 150.000 pakker fra kinesiske nettbutikker ankommer norske postkasser daglig i førjulstiden, hvor mange inneholder billigvarer.",
+     "img": "https://image.tu.no/7195916.webp?imageId=7195916&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=636&format=jpg",
+     "published": "2026-12-19T14:04Z"
+    },
+    {
+     "title": "Hytte lagt ut for salg til 75 millioner kroner",
+     "url": "https://e24.no/naeringsliv/i/7P5xqV/hvasser-hytte-lagt-ut-for-salg-for-75-mill",
      "source": "E24",
-     "summary": "Kommunen satser stort på ny teknologi for å møte eldrebølgen, med investeringer som kan ende på hundrevis av millioner kroner.",
-     "img": "https://akamai.vgc.no/v2/images/02f4c96a-9b23-37cf-8fbf-504344ceaa36?format=auto&w=1000&s=c72d900c32a816a840b9b65760353aaa7079b817",
-     "published": "2026-12-19T18:47Z"
-    },
-    {
-     "title": "Smart teknologi gjør småbiler til kraftige trekkvogner",
-     "url": "https://www.tu.no/elbil/smart-teknologi-kan-gjore-en-liten-bil-til-en-skikkelig-trekkvogn/7193662",
-     "source": "Teknisk Ukeblad",
-     "summary": "Stellantis har sikret seg patent på en løsning som gjør at selv små biler kan trekke tunge campingvogner og båthengere.",
-     "img": "https://image.tu.no/7196436.webp?imageId=7196436&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=14.63&heighty=0.00&heightw=35.24&heighth=100.00&width=1058&height=636&format=jpg",
-     "published": "2026-12-19T10:01Z"
-    },
-    {
-     "title": "Forhandlinger om batterifabrikken Morrow i Arendal",
-     "url": "https://www.tu.no/energi/krafttilgangen-kan-avgjore-morrow-salget/7195696",
-     "source": "Teknisk Ukeblad",
-     "summary": "Statlige aktører ber nå energiministeren om strømhjelp for å sikre fremdriften for batterifabrikken og nabotomten.",
-     "img": "https://image.tu.no/7196270.webp?imageId=7196270&width=1058&height=636&format=jpg",
-     "published": "2026-12-18T14:45Z"
+     "summary": "En hytte er lagt ut for salg med en prisantydning på 75 millioner kroner, noe som vil gi prisrekord i området hvis selgeren får det som han vil.",
+     "img": "https://akamai.vgc.no/v2/images/accddcab-44a6-3d60-8b6c-3191101cb7e2?format=auto&w=1000&s=ff1ec98e4013baa5fa0d4dd4a63a5a0e3c5ec91a",
+     "published": "2026-12-19T13:47Z"
     }
    ]
   },
@@ -66,71 +66,62 @@
    "name": "Vitenskap og teknologi",
    "stories": [
     {
-     "title": "Nord-Norge kan ha vært først ute med helleristninger",
-     "url": "https://www.forskning.no/arkeologi-bat-marin-teknologi/arets-ord-har-en-lang-historie-folk-i-nord-norge-kan-ha-vaert-forst-til-a-ro-i-skandinavia/2756557",
-     "source": "forskning.no",
-     "summary": "Nye forskningsfunn tyder på at folk i Nord-Norge kan ha vært pionerer innen helleristninger, selv om funn i Sør-Norge gjør historien kompleks.",
-     "img": "https://image.forskning.no/2757465.webp?imageId=2757465&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=2.47&heighty=5.88&heightw=29.62&heighth=78.65&width=1058&height=478&format=jpg",
-     "published": "2026-12-18T23:02Z"
+     "title": "Stiller spørsmål ved plastforskernes egne vaner",
+     "url": "https://gemini.no/2026/12/er-plastforskerne-hyklere/",
+     "source": "Gemini",
+     "summary": "Selv om forskere er blitt svært dyktige til å avdekke plast der den ikke hører hjemme, reises det spørsmål ved hvor flinke de selv er til å forhindre spredningen.",
+     "img": "https://gemini.no/wp-content/uploads/2026/12/plast-kronikk-foto-colourbox-265x152.jpg",
+     "published": "2026-12-18T03:05Z"
     },
     {
-     "title": "Slik brukte Kubrick romfartsteknologi for å filme i stearinlys",
-     "url": "https://www.openculture.com/2026/12/kubrick-revolutionary-camera-technology-barry-lyndon-painting.html",
-     "source": "Open Culture",
-     "summary": "Stanley Kubrick tok i bruk revolusjonerende kameralinser for å gi filmen Barry Lyndon et uttrykk som minner om 1700-talls malerier.",
-     "img": "https://i.ytimg.com/vi/f0b5Ebk_3y4/maxresdefault.jpg",
-     "published": "2026-12-18T09:01Z"
+     "title": "Solenergiens historiske opphav",
+     "url": "https://www.theparisreview.org/blog/2026/12/18/solar-flare/",
+     "source": "The Paris Review",
+     "summary": "Historien ser tilbake på tidlige oppfinnere på begynnelsen av 1900-tallet som forsøkte å utnytte solen til å generere elektrisitet.",
+     "img": "https://www.theparisreview.org/blog/wp-content/uploads/2026/12/cove-at-maiden-lane-workshop-modern-electrics-v02n06-1909-09-wrh-0004-1.jpg",
+     "published": "2026-12-18T15:04Z"
     },
     {
-     "title": "100 år siden teknologipioneren Johannes Moe ble født",
+     "title": "Heder for teknologisk samfunnsbygging",
      "url": "https://gemini.no/2026/12/johannes-moe-samfunnsbyggeren/",
      "source": "Gemini",
-     "summary": "Den tidligere NTH-rektoren og SINTEF-direktøren huskes spesielt for sine teknologiske bidrag til oppbyggingen av norsk industri.",
+     "summary": "Det markeres at det er 100 år siden NTH-rektor og SINTEF-direktør Johannes Moe ble født, og hans omfattende bidrag til norsk teknologi og samfunnsutvikling minnes.",
      "img": "https://gemini.no/wp-content/uploads/2026/12/johannesmoe_1985_ntb_81a9sfbap-i-265x152.jpg",
-     "published": "2026-12-18T03:01Z"
+     "published": "2026-12-18T03:04Z"
     }
    ]
   },
   {
    "id": "ki",
    "name": "Kunstig intelligens",
-   "stories": [
-    {
-     "title": "Bruker maskinlæring for å optimalisere driften av skibakken",
-     "url": "https://www.tu.no/it/hoster-data-for-a-fylle-skibakken-og-gjore-den-lonnsom/7195643",
-     "source": "Teknisk Ukeblad",
-     "summary": "Et lokalt idrettslag høster data og bruker maskinlæring for å gjøre skianlegget mer lønnsomt og fylle bakkene mer effektivt.",
-     "img": "https://image.tu.no/7195878.webp?imageId=7195878&x=0.00&y=42.08&cropw=100.00&croph=35.83&heightx=17.62&heighty=0.00&heightw=82.38&heighth=100.00&width=1058&height=636&format=jpg",
-     "published": "2026-12-18T13:58Z"
-    }
-   ]
+   "stories": []
   },
   {
    "id": "natur",
    "name": "Natur og miljø",
    "stories": [
     {
-     "title": "Forslag om å frede ærfuglen i Norge",
+     "title": "Organisasjon ber om fredning av ærfuglen",
      "url": "https://www.birdlife.no/organisasjonen/nyheter/?id=4168",
      "source": "BirdLife Norge",
-     "summary": "BirdLife Norge mener det er på tide med fredning når Miljødirektoratet nå skal revidere jakt- og fangsttidene for fuglearter.",
+     "summary": "BirdLife Norge mener Miljødirektoratet bør frede ærfuglen når jakt- og fangsttidene revideres til våren.",
      "img": "https://www.birdlife.no/thumbnails/88x88/innhold/bilder/2026/12/17/12982/arfugl_hann_i_flukt.jpg",
-     "published": "2026-12-17T00:01Z"
+     "published": "2026-12-17T00:04Z"
     },
     {
-     "title": "Forskere ser på nye metoder for å hindre plastforsøpling",
-     "url": "https://gemini.no/2026/12/er-plastforskerne-hyklere/",
-     "source": "Gemini",
-     "summary": "Miljøforskere undersøker hvordan vi kan bli flinkere til å hindre at plast havner i naturen, fremfor bare å finne den der den ikke hører hjemme.",
-     "img": "https://gemini.no/wp-content/uploads/2026/12/plast-kronikk-foto-colourbox-265x152.jpg",
-     "published": "2026-12-18T03:02Z"
+     "title": "Langtidsstudie viser endringer for kjøttmeis og blåmeis",
+     "url": "https://www.birdlife.no/fuglekunnskap/nyheter/?id=4162",
+     "source": "BirdLife Norge",
+     "summary": "En ny studie fra Rogaland viser at kjøttmeis og blåmeis hekker tidligere og har fått redusert kullstørrelse de siste 55 årene.",
+     "img": "https://www.birdlife.no/thumbnails/88x88/innhold/bilder/2026/12/15/12967/blameis.jpg",
+     "published": "2026-12-15T00:04Z"
     },
     {
      "title": "Vil gjøre nanomaterialer tryggere",
      "url": "https://www.uib.no/forskning/aktuelt/vil-gjore-nanomaterialer-tryggere",
      "source": "UiB",
      "summary": "Nanoteknologi forandrer medisin og hverdagsliv, men hvordan sikrer vi at nanomaterialene vi utvikler gir de tiltenkte fordelene uten å true menneskers helse eller miljøet?",
-     "published": "2026-12-16T11:11Z",
+     "published": "2026-12-16T11:14Z",
      "img": "https://www.uib.no/sites/default/files/styles/large/public/2026-12/mihaela%20cimpan%20-Bryggen_16.12.26%281.JPG.avif?itok=6XL5C1H1"
     }
    ]
@@ -140,28 +131,28 @@
    "name": "Psykologi",
    "stories": [
     {
-     "title": "Psykolog anbefaler fokus på selvledelse fremfor bare psykisk helse",
+     "title": "D-vitaminmangel kan knyttes til dårligere søvn",
+     "url": "https://www.psykologisk.no/nyheter/folk-med-lite-d-vitamin-sover-darligere/165845",
+     "source": "Psykologisk.no",
+     "summary": "Sammenhengen mellom lave verdier av vitamin D og søvnvansker er godt dokumentert, ifølge nevropsykolog Tomas Myklebust.",
+     "img": "https://image.psykologisk.no/165850.webp?imageId=165850&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=57.75&heighty=0.00&heightw=34.76&heighth=100.00&width=1058&height=478&format=jpg",
+     "published": "2026-12-20T05:04Z"
+    },
+    {
+     "title": "Anbefaler å fokusere på selvledelse framfor psykisk helse",
      "url": "https://www.psykologisk.no/nyheter/derfor-bor-vi-heller-snakke-om-selvledelse/165876",
      "source": "Psykologisk.no",
-     "summary": "Begrepet selvledelse oppfordrer til en proaktiv tilnærming der man tar eierskap til eget liv og mestring av hverdagen.",
+     "summary": "Psykologspesialist Haakon Rydning mener et fokus på selvledelse åpner for en mer proaktiv tilnærming til våre egne liv.",
      "img": "https://image.psykologisk.no/165885.webp?imageId=165885&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-19T05:01Z"
+     "published": "2026-12-19T05:04Z"
     },
     {
-     "title": "Ny forskning utfordrer kåringen av verdens lykkeligste land",
-     "url": "https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask",
-     "source": "Psyche",
-     "summary": "Ved å endre spørsmålene i undersøkelsene, viser forskning at helt andre land enn de vanlige nordiske kan havne på lykketoppen.",
-     "img": "https://images.aeonmedia.co/images/b240f0c0-49d9-4442-9ade-297193ba50cb/the-happiest-people-in-the-world-landscape-2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-     "published": "2026-12-18T11:02Z"
-    },
-    {
-     "title": "Utforskning av bevissthet gjennom klardrømming",
-     "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
-     "source": "Psyche",
-     "summary": "Ved å lære seg å være bevisst i drømme, kan man oppleve at grensene for ens egen bevissthet utvides inn i søvnen.",
-     "img": "https://images.aeonmedia.co/images/345b01b7-de4c-4c4e-9538-e3cea1c25d49/sz-rafael-de-nadai-a-uyhn_zt9o-unsplash.jpg?top=0&left=0&cropWidth=2576&cropHeight=1449&width=1200&quality=75&format=auto",
-     "published": "2026-12-18T11:01Z"
+     "title": "Slik kan du revurdere tidsbruk i en travel tid",
+     "url": "https://www.mindful.org/feel-like-you-dont-have-enough-time-this-holiday-season-try-an-energy-audit/",
+     "source": "Mindful",
+     "summary": "Psykolog Diana Hill foreslår en enkle energirevisjon med fire spørsmål for å finne ut hvor energien din faktisk tar veien når tiden føles knapp.",
+     "published": "2026-12-18T22:44Z",
+     "img": "https://www.mindful.org/content/uploads/Article-header_Feel-Like-You-Dont-Have-Enough-Time-This-Holiday-Season-Try-an-Energy-Audit-1.jpg"
     }
    ]
   },
@@ -170,28 +161,28 @@
    "name": "Helse og trening",
    "stories": [
     {
-     "title": "Første store kartlegging av tinnitus-plager i Norge",
+     "title": "FHI skal lede nytt nordisk samarbeid mot antibiotikaresistens",
+     "url": "https://www.fhi.no/nyheter/2026/fhi-skal-leie-nytt-nordisk-samarbeid-om-antibiotikaresistens/",
+     "source": "FHI",
+     "summary": "Folkehelseinstituttet skal lede prosjektet NordScan for å styrke kunnskapen om hvordan screening kan forebygge spredning av antibiotikaresistente mikrober.",
+     "published": "2026-12-17T11:48Z",
+     "img": "https://www.fhi.no/contentassets/5cf7dfe9e48b4dfb82d31bc58b7f23ce/antibiotikaresistens-befolkningen-petriskal-hvit-bakgrunn.png?preset=mainbodywidth&maxwidth=970&width=970"
+    },
+    {
+     "title": "Norsk kartlegging av plager knyttet til tinnitus",
      "url": "https://www.forskning.no/kjonnsforskjeller-i-helse-partner-psykisk-helse/for-forste-gang-i-norge-har-forskere-kartlagt-hvilke-plager-personer-med-tinnitus-har/2746504",
      "source": "forskning.no",
-     "summary": "Forskere har for første gang kartlagt hvilke plager personer med tinnitus har, og funnet at kvinner rapporterer om flest kroppslige plager.",
+     "summary": "For første gang har norske forskere kartlagt hvilke plager personer med tinnitus opplever, og funnene viser at kvinner rapporterer flest kroppslige plager.",
      "img": "https://image.forskning.no/2746518.jpg?imageId=2746518&panox=0.00&panoy=4.17&panow=100.00&panoh=71.67&heightx=21.97&heighty=0.00&heightw=41.43&heighth=100.00&width=1058&height=478&format=webp&width=1058&height=478&format=webp&format=jpg",
-     "published": "2026-12-19T23:02Z"
+     "published": "2026-12-19T23:05Z"
     },
     {
-     "title": "Rakfisk kan ha positive helsefordeler",
+     "title": "Kan rakfisk ha helsefordeler?",
      "url": "https://www.forskning.no/historie-humaniora-jul/kan-rakfisk-virkelig-vaere-sunn-slik-som-den-lukter/2757689",
      "source": "forskning.no",
-     "summary": "Siden rakfisk er fermentert, kan den ha flere helsefordeler for fordøyelsen og den generelle helsen ifølge forskning.",
+     "summary": "Forskning viser at den fermenterte maten rakfisk kan ha visse helsemessige fordeler, selv om enkelte grupper fremdeles bør utvise forsiktighet.",
      "img": "https://image.forskning.no/2757767.webp?imageId=2757767&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-18T23:02Z"
-    },
-    {
-     "title": "Norske erfaringer styrker håndhygiene i hele Europa",
-     "url": "https://www.fhi.no/nyheter/2026/norske-erfaringar-styrkjer-arbeidet-med-handhygiene-i-europa/",
-     "source": "FHI",
-     "summary": "Et nasjonalt forbedringsarbeid i Norge bidrar nå til å styrke arbeidet med håndhygiene og smittevern i europeiske helsetjenester.",
-     "published": "2026-12-17T06:02Z",
-     "img": "https://www.fhi.no/contentassets/2623b0cd91cb40b79f1f791322a75b2e/img_3107.jpg?preset=mainbodywidth&maxwidth=970&width=970"
+     "published": "2026-12-18T23:05Z"
     }
    ]
   },
@@ -200,28 +191,28 @@
    "name": "Barn og oppvekst",
    "stories": [
     {
-     "title": "Barnehagen der mennene er i flertall",
+     "title": "Friluftsbarnehage skiller seg ut med flertall av menn",
      "url": "https://www.barnehage.no/friluftsbarnehage-rekruttering/i-denne-barnehagen-er-mennene-i-klart-flertall/280037",
      "source": "Barnehage.no",
-     "summary": "Birkebeineren friluftsbarnehage skiller seg ut fra landsgjennomsnittet med en personalgruppe der menn er i klart flertall.",
+     "summary": "Mens mannlige ansatte er i kraftig mindretall i barnehagesektoren på landsbasis, er det en klar mannsdominans i Birkebeineren friluftsbarnehage.",
      "img": "https://image.barnehage.no/280051.webp?imageId=280051&x=0.00&y=0.83&cropw=100.00&croph=71.67&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg",
-     "published": "2026-12-18T12:15Z"
+     "published": "2026-12-18T12:18Z"
     },
     {
-     "title": "Færre førsteklassinger får utdelt eget nettbrett",
+     "title": "Kommuner brukte ekstra midler til å øke bemanningen",
+     "url": "https://www.utdanningsnytt.no/bemanning/toppet-bemanning-slik-brukte-barnehagene-pengene/513102",
+     "source": "Utdanningsnytt",
+     "summary": "Åtte av ti kommuner melder at økte statlige midler har gått til å styrke bemanningen i barnehagene som ledd i en langsiktig plan.",
+     "img": "https://image.utdanningsnytt.no/513138.jpg?imageId=513138&width=1587&height=954&format=jpg",
+     "published": "2026-12-17T11:14Z"
+    },
+    {
+     "title": "Færre førsteklassinger får egne digitale enheter",
      "url": "https://www.utdanningsnytt.no/digital-undervisning-nettbrett-ntb/faerre-forsteklassinger-far-eget-nettbrett/513476",
      "source": "Utdanningsnytt",
-     "summary": "De siste to årene har det vært en markant nedgang i antall elever som får egen PC eller nettbrett i den norske grunnskolen.",
+     "summary": "Tall fra regjeringen viser at andelen elever i grunnskolen med eget nettbrett eller PC har sunket med 18 prosentpoeng de siste to årene.",
      "img": "https://image.utdanningsnytt.no/460288.jpg?imageId=460288&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1587&height=954&format=jpg",
-     "published": "2026-12-18T11:15Z"
-    },
-    {
-     "title": "Nye bøker gir råd om å støtte barns handlekraft",
-     "url": "https://lithub.com/five-great-parenting-books-that-go-beyond-how-to/",
-     "source": "Literary Hub",
-     "summary": "Litteratur om barneoppdragelse fokuserer nå mer på hvordan voksne kan støtte barns evne til å mestre egne liv og valg.",
-     "img": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Untitled-Design-2026-12-17T141431.896-768x432.png",
-     "published": "2026-12-18T08:46Z"
+     "published": "2026-12-18T11:18Z"
     }
    ]
   },
@@ -230,26 +221,24 @@
    "name": "Tro, ånd og ettertanke",
    "stories": [
     {
-     "title": "Julehilsener binder den verdensvide kirken sammen",
+     "title": "Holder fast på salmenes tidløse betydning",
+     "url": "https://www.vl.no/min-tro/englesangen-var-preludiet-til-tidenes-gudstjeneste/10679861",
+     "source": "Vårt Land",
+     "summary": "Hans Olav Baden peker på at det ligger en form for radikalitet i å ta vare på og verdsette salmenes plass i kulturen og troen.",
+     "img": "https://image.vl.no/10680266.webp?imageId=10680266&x=14.31&y=56.73&cropw=82.18&croph=31.39&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=700&format=jpg",
+     "published": "2026-12-20T04:34Z"
+    },
+    {
+     "title": "Julehilsener fra den verdensvide kirke",
      "url": "https://www.kirken.no/nb-NO/om-kirken/aktuelt/jul-i-den-verdensvide-kirke/",
      "source": "Den norske kirke",
-     "summary": "Den norske kirke mottar hvert år hilsener fra samarbeidskirker over hele verden som feirer høytiden i et globalt fellesskap."
+     "summary": "Den norske kirke mottar i førjulstiden tradisjonelen troshilsener fra samarbeidskirker i ulike land og verdensdeler."
     },
     {
-     "title": "Mindfulness hjelper oss å balansere håp og aksept",
-     "url": "https://www.mindful.org/hope-or-acceptance-how-mindfulness-helps-you-hold-both/",
-     "source": "Mindful",
-     "summary": "Ved å praktisere tilstedeværelse kan man lære å akseptere nuet samtidig som man beholder håpet for fremtiden.",
-     "published": "2026-12-18T04:02Z",
-     "img": "https://www.mindful.org/content/uploads/Article-header_Hope-or-Acceptance-How-Mindfulness-Helps-You-Hold-Both.jpg"
-    },
-    {
-     "title": "Slik gjør du raushet til en familietradisjon i det nye året",
-     "url": "https://www.mindful.org/make-generosity-a-new-years-tradition/",
-     "source": "Mindful",
-     "summary": "Enkle ritualer kan hjelpe barn med å oppdage gleden ved å gi og reflektere over egne verdier i hverdagen.",
-     "published": "2026-12-17T19:38Z",
-     "img": "https://www.mindful.org/content/uploads/Article-header_The-Giving-Game-Generosity-in-the-Family.jpg"
+     "title": "Ny sjef for Forsvarets tros- og livssynskorps",
+     "url": "https://www.kirken.no/nb-NO/om-kirken/aktuelt/ny-sjef-for-ftlk/",
+     "source": "Den norske kirke",
+     "summary": "Torstein Tveiten Holten ble formelt innsatt som ny sjef for Forsvarets tros- og livssynskorps under en gudstjeneste i Akershus slottskirke."
     }
    ]
   },
@@ -258,28 +247,28 @@
    "name": "Kunst",
    "stories": [
     {
-     "title": "Finner internasjonale spor i norsk kulturarv",
+     "title": "Utforsker internasjonale spor i norsk kulturarv",
      "url": "https://www.uib.no/forskning/aktuelt/folger-tradene-bak-kulturarven",
      "source": "UiB",
-     "summary": "Professor Tim Parry-Williams har oppdaget ukjente internasjonale forbindelser bak tradisjonelle gjenstander som primstaver og folkedrakter.",
-     "published": "2026-12-17T12:01Z",
+     "summary": "Gjennom studier av primstaver, folkedrakter og tekstiler har professor Tim Parry-Williams funnet ukjente tråder og impulser utenfra.",
+     "published": "2026-12-17T12:04Z",
      "img": "https://www.uib.no/sites/default/files/styles/large/public/2026-12/Tim%20Parry%20Williams%20KMDjpg.jpg.avif?itok=L2UmELN4"
     },
     {
-     "title": "Nye portretter av kong Frederik 10. utfordrer tradisjonen",
-     "url": "https://kunstkritikk.no/det-konge/",
-     "source": "Kunstkritikk",
-     "summary": "En ny utstilling viser hvordan moderne kunstnere plasserer den danske kongen mellom symbolsk makt og menneskelig tvetydighet.",
-     "published": "2026-12-18T10:50Z",
-     "img": "https://cdn.kunstkritikk.no/uploads/2026/12/02.-Cathrine-Raben-Davidsen-Frederik-10.-detalje-Foto-Anders-Sune-Berg-2.jpg"
-    },
-    {
-     "title": "Afrikansk samtidskunst stilles ut på Amos Rex",
+     "title": "Utstilling løfter fram kunstnere fra afrikansk og afronordisk diaspora",
      "url": "https://kunstkritikk.no/the-limits-of-subtlety/",
      "source": "Kunstkritikk",
-     "summary": "Utstillingen viser verk fra afrikanske kunstnere og den afro-nordiske diasporaen med fokus på subtile og tankevekkende uttrykk.",
-     "published": "2026-12-18T12:14Z",
+     "summary": "Amos Rex viser en gruppeutstilling med kunstnere fra den afronordiske diasporan som utforsker subtile og nære uttrykk.",
+     "published": "2026-12-18T12:17Z",
      "img": "https://cdn.kunstkritikk.no/uploads/2026/12/AkinbodeAkinbiyi2_TuomasUusheimo-1.jpeg"
+    },
+    {
+     "title": "Kunstner Charlotte Thrane ser tilbake på kunståret",
+     "url": "https://kunstkritikk.no/19-december-15/",
+     "source": "Kunstkritikk",
+     "summary": "Kunstneren Charlotte Thrane ser tilbake på et år preget av innadvendte, men hevnlystne verk.",
+     "published": "2026-12-19T07:47Z",
+     "img": "https://cdn.kunstkritikk.no/uploads/2026/12/Marie-Sondergaard-Lolk-12-2.jpg"
     }
    ]
   },
@@ -288,28 +277,28 @@
    "name": "Musikk",
    "stories": [
     {
-     "title": "Lou Reed innlemmes i Songwriters Hall of Fame",
-     "url": "https://stereogum.com/2572910/lou-reed-will-be-inducted-into-songwriters-hall-of-fame/news/",
-     "source": "Stereogum",
-     "summary": "Den legendariske musikeren får en velfortjent plass blant historiens viktigste låtskrivere i den prestisjetunge æreshallen.",
-     "img": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-73999526.jpg?w=564",
-     "published": "2026-12-19T19:31Z"
-    },
-    {
-     "title": "Jazzstjernene Solveig Slettahjell og Dee Dee Bridgewater til Maijazz",
+     "title": "To kjente vokalister klare for Maijazz 2027",
      "url": "https://jazzinorge.no/2026/12/18/to-sterke-stemmer-til-maijazz/",
      "source": "Jazz i Norge",
-     "summary": "To av jazzens ledende vokalister er bekreftet til programmet for Maijazz 2027 i Stavanger.",
-     "published": "2026-12-18T09:01Z",
+     "summary": "Solveig Slettahjell og Dee Dee Bridgewater er blant de første store artistene som er sluppet til programmet for Maijazz i Stavanger.",
+     "published": "2026-12-18T09:04Z",
      "img": "https://jazzinorge.no/content/uploads/2026/12/solveig_slettahjell_3_foto-Agnete-Brun_2.jpg"
     },
     {
-     "title": "Elton John setter rekord med 53 år gammel julelåt",
-     "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
-     "source": "The Guardian (musikk)",
-     "summary": "Klassikeren \"Step Into Christmas\" har endelig nådd førsteplassen i Storbritannia takket være en ny versjon.",
-     "img": "https://i.guim.co.uk/img/media/5a285814ff2d922dcdbdd1a42a485705cf8cffb1/0_0_3929_3142/master/3929.jpg?width=140&quality=85&auto=format&fit=max&s=cb0f0e9fd333701f0180d7a99954dbf9",
-     "published": "2026-12-18T18:05Z"
+     "title": "NPR Music kårer årets beste låt",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081476/as-npr-music-picks-best-song-of-the-year-we-get-mon-lafertes-reaction",
+     "source": "NPR Music",
+     "summary": "NPR Music har landet på årets beste låt og snakket med artisten Mon Laferte om responsen på utmerkelsen.",
+     "published": "2026-12-19T22:23Z",
+     "img": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+     "title": "Lou Reed innlemmes i Songwriters Hall Of Fame",
+     "url": "https://stereogum.com/2572910/lou-reed-will-be-inducted-into-songwriters-hall-of-fame/news/",
+     "source": "Stereogum",
+     "summary": "Den legendariske artisten Lou Reed blir posthumt innlemmet i Songwriters Hall Of Fame.",
+     "img": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-73999526.jpg?w=564",
+     "published": "2026-12-19T19:34Z"
     }
    ]
   },
@@ -318,28 +307,28 @@
    "name": "Litteratur",
    "stories": [
     {
-     "title": "Ellen Marie Thelle har fullført sitt nibindsverk",
-     "url": "https://www.vl.no/kultur/skrev-ni-romaner-pa-ni-ar/10684543",
-     "source": "Vårt Land",
-     "summary": "Etter ni år og ni romaner gir forfatteren sitt aller første avisintervju om det omfattende litterære prosjektet.",
-     "img": "https://image.vl.no/10684550.webp?imageId=10684550&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=700&format=jpg",
-     "published": "2026-12-19T19:01Z"
+     "title": "Bokklubbenes nye og kreative møteformer",
+     "url": "https://www.theguardian.com/books/2026/dec/19/kink-wine-or-walking-which-of-the-new-book-clubs-is-right-for-you",
+     "source": "The Guardian (bøker)",
+     "summary": "Litteraturlesing og lesesirkler har fått et oppsving med nye sosiale og uformelle konsepter for bokelskere.",
+     "img": "https://i.guim.co.uk/img/media/69ec99e7c8254cf694a03509f299a0daed5b052f/0_764_3248_2597/master/3248.jpg?width=140&quality=85&auto=format&fit=max&s=aab78ca2934054a8f869b16e07050bb0",
+     "published": "2026-12-19T09:04Z"
     },
     {
-     "title": "Raffis klassiske barnesang blir bildebok",
+     "title": "Klassisk barnesang feirer 50 år som bildebok",
      "url": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen",
      "source": "NPR Books",
-     "summary": "Den populære sangen \"I Wonder If I'm Growing\" feirer 50 år med nye illustrasjoner av den anerkjente Jon Klassen.",
-     "published": "2026-12-19T12:01Z",
+     "summary": "Raffis kjente sang «I Wonder If I'm Growing» har runda 50 år og utgis i ny drkt som bildebok med illustrasjoner av Jon Klassen.",
+     "published": "2026-12-19T12:04Z",
      "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1195x672+0+670/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2F91%2F3d22493c46b286257d2e7fa66e91%2Fi-wonder-if-im-growing-opening.jpg"
     },
     {
-     "title": "Her er de prisvinnende romanene fra 2026",
-     "url": "https://lithub.com/the-award-winning-novels-of-2026/",
-     "source": "Literary Hub",
-     "summary": "En oversikt viser årets vinnere av gjeve litterære priser som Pulitzer og National Book Award.",
-     "img": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Award-Winning-Novels-768x381.png",
-     "published": "2026-12-18T09:02Z"
+     "title": "Forfatter bak nibindsverk gir sitt første avisintervju",
+     "url": "https://www.vl.no/kultur/skrev-ni-romaner-pa-ni-ar/10684543",
+     "source": "Vårt Land",
+     "summary": "Etter å ha brukt ni år på å skrive ni romaner, gir forfatter Ellen Marie Thelle sitt aller første intervju til pressen.",
+     "img": "https://image.vl.no/10684550.webp?imageId=10684550&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=700&format=jpg",
+     "published": "2026-12-19T19:04Z"
     }
    ]
   },
@@ -348,28 +337,28 @@
    "name": "Film, scene og historie",
    "stories": [
     {
-     "title": "Guide til julens store filmopplevelser",
-     "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/19/guardian-critics-christmas-new-year-films-avengers-dune-paper-tiger",
-     "source": "The Guardian (film)",
-     "summary": "Kritikere anbefaler blant annet den visuelt imponerende \"Dune: Part 3\" og sci-fi-filmen \"Project Hail Mary\" for kinoopplevelser i julen.",
-     "img": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/928_0_2615_2092/master/2615.jpg?width=140&quality=85&auto=format&fit=max&s=8fb9006f84bac3151bbc83c761647632",
-     "published": "2026-12-19T06:01Z"
+     "title": "Nytt styre oppnevnt for Fond for lyd og bilete",
+     "url": "https://www.ballade.no/bransjen/nytt-styre-i-fond-for-lyd-og-bilete/",
+     "source": "Ballade",
+     "summary": "Kultur- og likestillingsdepartementet har utpekt medlemmene som skal sitte i styret for Fond for lyd og bilete for perioden 2027–2029.",
+     "img": "https://www.ballade.no/wp-content/uploads/2026/12/Thomas-Ryjord-FLB-foto_Ina-Stenvig.jpg",
+     "published": "2026-12-18T16:40Z"
     },
     {
-     "title": "Historien om celestaen – det hemmelige instrumentet i Nøtteknekkeren",
-     "url": "https://www.npr.org/2026/12/19/nx-s1-6040449/the-secret-instrument-you-hear-every-december-how-tchaikovsky-hid-the-celesta",
-     "source": "NPR Music",
-     "summary": "Tchaikovsky holdt instrumentet skjult for å overraske publikum med den unike klangen i den berømte \"Sukkerfeens dans\".",
-     "published": "2026-12-19T12:38Z",
-     "img": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+     "title": "Rebekka Karijord kan bli Oscar-nominert",
+     "url": "https://www.ballade.no/filmmusikk/rebekka-karijord-i-oscar-lopet-med-filmmusikken-til-tenzing/",
+     "source": "Ballade",
+     "summary": "Musikkeren og komponisten har skapt lydsporet til filmen «Tenzing» og er med i kampen om en Oscar-nominasjon.",
+     "img": "https://www.ballade.no/wp-content/uploads/2026/12/rebekkakarijord_foto-Marta-Thisner-e1797538399556-1024x968.jpeg",
+     "published": "2026-12-17T20:36Z"
     },
     {
-     "title": "Forslag om å fornye den nasjonale filmprisen Amanda",
-     "url": "https://rushprint.no/2026/12/min-kjaere-amanda/",
-     "source": "Rushprint",
-     "summary": "Produsent Frederick P. N. Howard ønsker å styrke Amanda-prisen og gjøre den mer sentral i feiringen av norsk film.",
-     "published": "2026-12-17T11:39Z",
-     "img": "https://rushprint.no/wp-content/uploads/2026/12/Julepyntet-Amanda-statuett-i-blank-finish.jpeg"
+     "title": "Folk i Nord-Norge kan ha vært først med dette",
+     "url": "https://www.forskning.no/arkeologi-bat-marin-teknologi/arets-ord-har-en-lang-historie-folk-i-nord-norge-kan-ha-vaert-forst-til-a-ro-i-skandinavia/2756557",
+     "source": "forskning.no",
+     "summary": "Men en mystisk helleristning i Bærum gjør historien komplisert.",
+     "img": "https://image.forskning.no/2757465.webp?imageId=2757465&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=2.47&heighty=5.88&heightw=29.62&heighth=78.65&width=1058&height=478&format=jpg",
+     "published": "2026-12-18T23:05Z"
     }
    ]
   },
@@ -378,28 +367,28 @@
    "name": "Spill og hobby",
    "stories": [
     {
-     "title": "Oppfølger til 007 First Light er offisielt bekreftet",
-     "url": "https://www.gamer.no/artikler/oppfolger-til-007-first-light-offisielt-bekreftet/521594",
-     "source": "Gamer.no",
-     "summary": "Utvikleren IO Interactive skal stå bak det neste kapittelet i spillserien om den verdenskjente agenten James Bond.",
-     "img": "https://i.bo3.no/image/395560/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?c=0&h=337&w=599",
-     "published": "2026-12-19T11:26Z"
+     "title": "Julekalender byr på klassisk skytespillmoro",
+     "url": "https://spillhistorie.no/2026/12/19/julekalender-luke-19-boogie-wings-og-julenissemechen/",
+     "source": "Spillhistorie.no",
+     "summary": "Dagens luke i spilljulekalenderen retter søkelyset mot fargerike retro-skytere med julenissemekker.",
+     "img": "https://i0.wp.com/spillhistorie.no/wp-content/uploads/2026/12/julekalender_19.jpg?fit=300%2C150&ssl=1",
+     "published": "2026-12-19T08:35Z"
     },
     {
-     "title": "Sandcastle byr på realistisk strandlek i vintermørket",
+     "title": "Virtuell sandstrand gir ro i vintermørket",
      "url": "https://spillhistorie.no/2026/12/18/inntrykk-sandcastle/",
      "source": "Spillhistorie.no",
-     "summary": "Dette spillet lar spilleren slappe av med å bygge sandslott på en detaljert og naturtro strand, perfekt for mørke vinterkvelder.",
+     "summary": "Spillet Sandcastle byr på muligheten til å leke seg på en svært realistisk gjenskapt sandstrand for den som søker litt lys i mørketiden.",
      "img": "https://i0.wp.com/spillhistorie.no/wp-content/uploads/2026/12/sandcastle.jpg?fit=300%2C150&ssl=1",
-     "published": "2026-12-18T13:19Z"
+     "published": "2026-12-18T13:22Z"
     },
     {
-     "title": "Skaperen av Vampire Survivors slipper gratis retrospill",
+     "title": "Vampyre Survivors-utviklerne slapp retro-flerspiller",
      "url": "https://www.gamer.no/artikler/vampire-survivors-utvikleren-slapp-akkurat-et-retroinspirert-flerspillerspill-som-er-gratis-hvis-du-er-kjapp/521590",
      "source": "Gamer.no",
-     "summary": "Utvikleren har lansert et nytt flerspillerspill som er tilgjengelig uten kostnad for spillere som er raskt ute.",
+     "summary": "Skaperne bak Vampire Survivors har overrasket med å slippe et nytt, retroinspirert flerspillerspill som er tilgjengelig uten kostnad en begrenset tid.",
      "img": "https://i.bo3.no/image/405374/ss_3a491304fb08b523ddb37b632afe79c6173e2741.1920x1080.jpg?c=0&h=337&w=599",
-     "published": "2026-12-19T05:21Z"
+     "published": "2026-12-19T05:24Z"
     }
    ]
   },
@@ -408,45 +397,45 @@
    "name": "Sport",
    "stories": [
     {
-     "title": "Solbakken åpner for Viking-kometen på landslaget",
-     "url": "https://www.aftenposten.no/sport/fotball/i/bkz4oe/solbakken-aapner-for-viking-kometen-paa-landslaget",
-     "source": "Aftenposten",
-     "summary": "Tobias Moi (20) kan velge mellom tre landslag, og landslagssjef Ståle Solbakken bekrefter nå at juvelen er aktuell for Norge.",
-     "img": "https://akamai.vgc.no/v2/images/9820e0de-7089-30b4-842a-f5358f60dc9f?format=auto&w=1000&s=0bce4eb98f019120b08a61c799c05552778fefbe",
-     "published": "2026-12-18T18:20Z"
-    },
-    {
-     "title": "Frisk Asker vant toppoppgjøret mot Vålerenga",
+     "title": "Frisk Asker slo serielederen etter sterk snuoperasjon",
      "url": "https://www.vg.no/sport/i/7P5yq4/frisk-asker-vant-toppkampen-slo-serieleder-vaalerenga",
      "source": "VG",
-     "summary": "Etter en imponerende snuoperasjon sikret Frisk Asker seieren mot serielederen i eliteserien i ishockey.",
+     "summary": "Vålerenga måtte se seieren ryke mot slutten da Frisk Asker kjempet seg tilbake og vant toppkampen i eliteserien i ishockey.",
      "img": "https://akamai.vgc.no/v2/images/fc33ff4f-135c-33e6-86a4-8b7489c09145?format=auto&w=1000&s=c72055d95f9305f4709f8e237f0bc9e2377205de",
-     "published": "2026-12-19T20:09Z"
+     "published": "2026-12-19T20:12Z"
     },
     {
-     "title": "Antonio Nusa med målgivende pasning i Leipzig-seier",
+     "title": "Målgivende pasning da Leipzig sikret seieren",
      "url": "https://www.vg.no/sport/i/4EzVEo/nusa-assist-i-etterlengtet-triumf-ryerson-utvist-for-dortmund",
      "source": "VG",
-     "summary": "Den norske unggutten bidro til at RB Leipzig vant 2–0 i kampen mot Dortmund med en presis målgivende pasning.",
+     "summary": "Antonio Nusa bidro med en assist i RB Leipzigs 2–0-seier over Dortmund.",
      "img": "https://akamai.vgc.no/v2/images/104a2766-b5ae-3516-8d7f-908575ee77e9?format=auto&w=1000&s=47b2c9bc713fba926957f52c134e219a6b1ccc29",
-     "published": "2026-12-19T19:34Z"
+     "published": "2026-12-19T19:37Z"
+    },
+    {
+     "title": "Tyskland til sin første håndball-EM-finale på over tre tiår",
+     "url": "https://www.aftenposten.no/sport/i/xJ49bV/haandball-tyskland-klar-for-foerste-em-finale-paa-32-aar-glisne-tribuner",
+     "source": "Aftenposten",
+     "summary": "Med 29-25 over Ungarn er det tyske landslaget klare for finale i mesterskapet for første gang på 32 år.",
+     "img": "https://akamai.vgc.no/v2/images/7127f7b8-e8a1-36e5-8195-ec8d1a317500?format=auto&w=1000&s=7c1b0952efa29cd83b4a5abb57201107d2f37a02",
+     "published": "2026-12-18T18:23Z"
     }
    ]
   }
  ],
  "stats": {
-  "total": 1008,
-  "chosen": 43,
-  "notchosen": 211,
+  "total": 1006,
+  "chosen": 42,
+  "notchosen": 206,
   "removed": {
-   "uro": 34,
-   "format": 28,
-   "krim": 61,
-   "kjendis": 186,
-   "gammel": 353,
-   "sykdom": 34,
-   "konflikt": 29,
-   "betalt": 29
+   "kjendis": 192,
+   "format": 25,
+   "uro": 33,
+   "krim": 58,
+   "gammel": 355,
+   "sykdom": 35,
+   "konflikt": 32,
+   "betalt": 28
   }
  },
  "today": {
@@ -981,42 +970,42 @@
     "min": 3,
     "max": 4,
     "symbol": "lightrain",
-    "rain6": 0.0
+    "rain6": 3.9
    },
    "kristiansand": {
     "temp": 6,
     "min": 5,
     "max": 6,
-    "symbol": "rain",
-    "rain6": 5.9
+    "symbol": "lightrain",
+    "rain6": 2.7
    },
    "trondheim": {
-    "temp": 4,
-    "min": 1,
-    "max": 5,
-    "symbol": "fair_day",
+    "temp": 3,
+    "min": 2,
+    "max": 6,
+    "symbol": "partlycloudy_day",
     "rain6": 0.0
    },
    "tromso": {
     "temp": 4,
     "min": 4,
-    "max": 6,
+    "max": 5,
     "symbol": "cloudy",
     "rain6": 0.0
    },
    "bergen": {
     "temp": 6,
     "min": 6,
-    "max": 8,
-    "symbol": "lightrainshowers_day",
-    "rain6": 0.0
+    "max": 7,
+    "symbol": "lightrain",
+    "rain6": 0.8
    },
    "stavanger": {
-    "temp": 7,
+    "temp": 8,
     "min": 7,
     "max": 8,
     "symbol": "lightrain",
-    "rain6": 0.0
+    "rain6": 1.0
    }
   },
   "date": "2026-12-20"
